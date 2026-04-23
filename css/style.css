@@ -1006,23 +1006,15 @@ textarea.form-control {
   transition: 0.3s;
 }
 
-/* Primary */
-.btn-primary {
-  background: #fff;
-  color: #0077c8;
-  border: none;
-}
-
-.btn-primary:hover {
-  background: #add3ed;
-}
-
 /* Outline */
 .btn-outline-light {
   border: 1px solid #fff;
   color: #fff;
 }
-
+.div-top{
+  display: flex;
+    justify-content: space-around;
+}
 .btn-outline-light:hover {
   background: #fff;
   color: #0077c8;
@@ -1125,6 +1117,156 @@ textarea.form-control {
 
 .breadcrumb-list .active {
   color: #fff;
+}
+.checklist-section{
+  padding:70px 0;
+}
+
+.section-heading{
+  text-align:center;
+  margin-bottom:50px;
+}
+
+.section-heading h1{
+  font-size:38px;
+  font-weight:700;
+  color:#0f172a;
+  margin-bottom:15px;
+}
+
+.section-heading p{
+  font-size:16px;
+  color:#64748b;
+  max-width:850px;
+  margin:0 auto;
+  line-height:1.7;
+}
+
+.checklist-card{
+  background:#fff;
+  border-radius:16px;
+  padding:28px 24px;
+  height:100%;
+  box-shadow:0 8px 25px rgba(15, 23, 42, 0.08);
+  border:1px solid #e5e7eb;
+  transition:all 0.3s ease;
+}
+
+.checklist-card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 14px 35px rgba(15, 23, 42, 0.12);
+}
+
+.checklist-card h3{
+  font-size:20px;
+  font-weight:700;
+  color:#004271;
+  margin-bottom:20px;
+  line-height:1.4;
+}
+
+.checklist-card ul{
+  padding-left:0;
+  margin-bottom:0;
+  list-style:none;
+}
+
+.checklist-card ul li{
+  position:relative;
+  padding-left:28px;
+  margin-bottom:12px;
+  font-size:15px;
+  color:#374151;
+  line-height:1.6;
+}
+
+.checklist-card ul li::before{
+  content:"✔";
+  position:absolute;
+  left:0;
+  top:0;
+  color:#16a34a;
+  font-weight:700;
+}
+
+.sub-category{
+  font-size:17px;
+  font-weight:700;
+  color:#111827;
+  margin-top:18px;
+  margin-bottom:12px;
+  border-left:4px solid #0d6efd;
+  padding-left:10px;
+}
+
+.cta-box{
+  background:linear-gradient(135deg, #0d6efd, #0b5ed7);
+  color:#fff;
+  padding:35px 25px;
+  border-radius:18px;
+  text-align:center;
+  margin-top:50px;
+  box-shadow:0 12px 30px rgba(13, 110, 253, 0.25);
+}
+
+.cta-box h4{
+  font-size:28px;
+  font-weight:700;
+  margin-bottom:12px;
+}
+
+.cta-box p{
+  margin-bottom:0;
+  font-size:16px;
+  line-height:1.7;
+  color:#eaf2ff;
+}
+.apply-btn{
+  background: #004371;
+  color: #ffffff;
+  height: 30px;
+  padding: 4px 10px;
+  font-size: 14px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 600;
+}
+.card-section .card a{
+  text-decoration: none;
+  color: #000;
+  font-weight: 600;
+}
+.card-section .card a:hover{
+  color: #034593;
+}
+.mentor-benefit-box {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.06);
+  margin-bottom: 20px;
+}
+.mentor-benefit-box h5{
+  font-size:18px;
+  font-weight:700;
+  margin-bottom:10px;
+}
+.mentor-benefit-box p{
+  margin-bottom:0;
+  color:#6b7280;
+  line-height:1.7;
+}
+@media (max-width:767px){
+  .checklist-card{
+    padding:22px 18px;
+  }
+
+  .checklist-card h3{
+    font-size:20px;
+  }
+  .section-heading h1 {
+    font-size: 30px;
+}
 }
 /* Responsive */
 @media (max-width: 1199px) {
