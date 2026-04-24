@@ -18,24 +18,87 @@
 <body>
 
     <!-- HEADER -->
-    <nav class="navbar navbar-expand-lg bg-white sticky-top">
-        <div class="container">
+    <nav class="navbar navbar-expand-lg bg-white sticky-top shadow-sm">
+        <div class="container">    
             <a class="navbar-brand logo-img" href="index.html">
-                <img src="img/logo.jpg" class="img-fluid">
-            </a>
-            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+                <img src="img/logo.jpg" class="img-fluid" alt="Logo">
+            </a>    
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
                 <span class="navbar-toggler-icon"></span>
-            </button>
+            </button>    
             <div class="collapse navbar-collapse" id="nav">
-                <ul class="navbar-nav mx-auto">
-                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="products-and-services.html">Products & Services</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#">Pricing</a></li>
+                <ul class="navbar-nav mx-auto">    
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item mega-dropdown">
+                        <a class="nav-link mega-toggle" href="#">Products & Services<i class="bi bi-chevron-down ms-1"></i></a>    
+                        <div class="mega-menu shadow">
+                            <div class="row g-4">    
+                                <div class="col-lg-3">
+                                    <button class="mega-title" type="button">FOR STARTUPS</button>
+                                    <h6 class="mega-heading">FOR STARTUPS</h6>    
+                                    <ul class="mega-list">
+                                        <li><a href="idea-validation.html">Idea Validation</a></li>
+                                        <li><a href="business-incorporation.html">Business Incorporation</a></li>
+                                        <li><a href="business-mentorship.html">Business Mentorship</a></li>
+                                        <li><a href="investment-pitch-support.html">Investment Pitch Support</a></li>
+                                    </ul>
+                                </div>    
+                                <div class="col-lg-3">
+                                    <button class="mega-title" type="button">FOR GROWING BUSINESSES</button>
+                                    <h6 class="mega-heading">FOR GROWING BUSINESSES</h6>    
+                                    <ul class="mega-list">
+                                        <li><a href="#">Business Advisory</a></li>
+                                        <li><a href="#">Marketplace Platform</a></li>
+                                        <li><a href="#">Sales & Marketing</a></li>
+                                        <li><a href="#">Process Automation</a></li>
+                                    </ul>
+                                </div>    
+                                <div class="col-lg-3">
+                                    <button class="mega-title" type="button">FOR MATURE ORGANIZATIONS</button>
+                                    <h6 class="mega-heading">FOR MATURE ORGANIZATIONS</h6>    
+                                    <ul class="mega-list">
+                                        <li><a href="#">ERP Consulting</a></li>
+                                        <li><a href="#">Business Scaling</a></li>
+                                        <li><a href="#">Risk Management</a></li>
+                                        <li><a href="#">Performance Strategy</a></li>
+                                    </ul>
+                                </div>    
+                                <div class="col-lg-3">
+                                    <button class="mega-title" type="button">INTEGRATED SERVICES</button>
+                                    <h6 class="mega-heading">INTEGRATED SERVICES</h6>    
+                                
+                                    <div class="row">
+                                        <div class="col-7">
+                                            <ul class="mega-list">
+                                                <li><a href="#">Website Development</a></li>
+                                                <li><a href="#">Marketplace</a></li>
+                                                <li><a href="#">Digital Marketing</a></li>
+                                                <li><a href="#">Payment Gateway</a></li>
+                                            </ul>
+                                        </div>
+                                
+                                        <div class="col-5">
+                                            <ul class="mega-list">
+                                                <li><a href="#">CRM Solutions</a></li>
+                                                <li><a href="#">Cloud Support</a></li>
+                                                <li><a href="#">Mobile App</a></li>
+                                                <li><a href="#">IT Consulting</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>    
+                     <li class="nav-item"><a class="nav-link" href="#">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Knowledge Centre</a></li>
                     <li class="nav-item"><a class="nav-link" href="#">Marketplace</a></li>
                     <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
                     <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
-                </ul>
-                <div class="d-flex gap-2">
+                </ul>    
+                <div class="d-flex gap-2 mt-3 mt-lg-0 flex-column flex-lg-row">
                     <button class="btn btn-light">Login</button>
                     <button class="btn btn-primary">Start Free</button>
                 </div>
@@ -54,274 +117,236 @@
         </div>
     </section>
    
-    <section class="section-padding bg-light py-5">
+    <section class="section-padding bg-light py-5 ">
         <div class="container">
-    
             <!-- Heading -->
-            <div class="text-center mb-5">
-                <span class="section-subtitle">Why It Matters</span>
-                <h2 class="section-title">Why Business Mentorship Matters</h2>
+            <div class="text-center">
+                <span class="section-subtitle">Business Mentorship</span>
+                <h2 class="section-title">Learn. Build. Scale—with the right guidance.</h2>
                 <p class="section-desc">
-                    Building a business is not only about having a good idea. It is about taking the right steps
-                    at the right time. With expert mentorship, businesses get strategic direction, practical
-                    problem-solving support, and clarity on growth opportunities.
+                    At Bizzcrate, we connect you with industry-experienced entrepreneurs, global professors, seasoned business leaders, and CXO-level consultants who have built, scaled, and transformed businesses across industries.
+                </p>
+                <p class="section-desc">
+                    Our mentorship is not theoretical—it’s practical, experience-driven, and tailored to your unique business journey. Whether you're just starting out or scaling an established enterprise, we act as your strategic partner—guiding, nurturing, and accelerating your growth.
                 </p>
             </div>
-    
-            <div class="row justify-content-center">
-    
-                <!-- 1 -->
-                <div class="col-md-4 col-sm-6 mb-4">
-                    <div class="feature-box1 text-center p-4 h-100">
-                        <div class="icon-box">
-                            <i class="bi bi-lightbulb"></i>
-                        </div>
-                        <h4>Strategic Clarity</h4>
-                        <p>
-                            Get direction on business goals, market positioning, and next steps with guidance
-                            from experienced professionals.
-                        </p>
-                    </div>
-                </div>
-    
-                <!-- 2 -->
-                <div class="col-md-4 col-sm-6 mb-4">
-                    <div class="feature-box1 text-center p-4 h-100">
-                        <div class="icon-box">
-                            <i class="bi bi-graph-up-arrow"></i>
-                        </div>
-                        <h4>Growth Planning</h4>
-                        <p>
-                            Develop practical strategies for revenue growth, customer acquisition, and sustainable
-                            scaling without guesswork.
-                        </p>
-                    </div>
-                </div>
-    
-                <!-- 3 -->
-                <div class="col-md-4 col-sm-6 mb-4">
-                    <div class="feature-box1 text-center p-4 h-100">
-                        <div class="icon-box">
-                            <i class="bi bi-shield-check"></i>
-                        </div>
-                        <h4>Better Decision-Making</h4>
-                        <p>
-                            Reduce risk by learning from mentors who have already handled challenges similar to yours.
-                        </p>
-                    </div>
-                </div>
-    
-            </div>
-    
         </div>
     </section>
     
-      <!-- What We Offer -->
-      <section class="section-padding bg-white py-5">
+    <section class="checklist-section pt-5">
         <div class="container">
-    
-            <!-- Heading -->
-            <div class="text-center mb-5">
-                <span class="section-subtitle">Mentorship Scope</span>
-                <h2 class="section-title">What Our Mentorship Covers</h2>
-                <p class="section-desc">
-                    Our mentorship support is designed to address the real challenges businesses face at each stage.
-                </p>
+            <div class="section-heading">
+                <h1>What We Offer Under Business Mentorship</h1>
+              
             </div>
     
-            <div class="row justify-content-center">
+            <div class="row g-4">
     
-                <!-- 1 -->
-                <div class="col-md-4 col-lg-3 col-sm-6 mb-4">
-                    <div class="feature-box1 text-center p-4 h-100">
-                        <div class="icon-box">
-                            <i class="bi bi-search"></i>
+                <div class="col-lg-6">
+                    <div class="checklist-card">
+                        <div class="div-top">
+                            <h3>1. Startup Ideation & Validation</h3>
+                            <a href="" class="apply-btn">Apply</a>
                         </div>
-                        <h4>Business Model Review</h4>
+                        <ul>
+                            <li>Refining business ideas into viable models</li>
+                            <li>Market research & opportunity analysis</li>
+                            <li>Product-market fit validation</li>
+                            <li>MVP strategy planning</li>
+                        </ul>
+                    </div>
+                </div>
+    
+                <div class="col-lg-6">
+                    <div class="checklist-card">
+                        <div class="div-top">
+                            <h3>2. Business Strategy & Planning</h3>
+                            <a href="" class="apply-btn">Apply</a>
+                        </div>
+                        <ul>
+                            <li>End-to-end business plan development</li>
+                            <li>Go-to-market strategy</li>
+                            <li>Competitive positioning</li>
+                            <li>Revenue model & pricing strategy</li>
+                        </ul>
+                    </div>
+                </div>
+    
+                <div class="col-lg-6">
+                    <div class="checklist-card">
+                        <div class="div-top">
+                            <h3>3. One-on-One Expert Mentorship</h3>
+                            <a href="" class="apply-btn">Apply</a>
+                        </div>
+                        <ul>
+                            <li>Personalized mentorship sessions</li>
+                            <li>Industry-specific expert guidance</li>
+                            <li>Problem-solving with experienced entrepreneurs</li>
+                            <li>Continuous strategic support</li>
+                        </ul>
+                    </div>
+                </div>
+    
+                <div class="col-lg-6">
+                    <div class="checklist-card">
+                        <div class="div-top">
+                            <h3>4. Financial Planning & Profitability</h3>
+                            <a href="" class="apply-btn">Apply</a>
+                        </div>
+                        <ul>
+                            <li>Cost optimization strategies</li>
+                            <li>Unit economics & margin improvement</li>
+                            <li>Financial projections & forecasting</li>
+                            <li>Fundraising readiness & investor alignment</li>
+                        </ul>
+                    </div>
+                </div>
+    
+                <div class="col-lg-6">
+                    <div class="checklist-card">
+                        <div class="div-top">
+                            <h3>5. Branding & Market Positioning</h3>
+                            <a href="" class="apply-btn">Apply</a>
+                        </div>
+                        <ul>
+                            <li>Brand identity creation & refinement</li>
+                            <li>Customer segmentation & targeting</li>
+                            <li>Digital branding strategy</li>
+                            <li>Trust-building & authority positioning</li>
+                        </ul>
+                    </div>
+                </div>
+    
+                <div class="col-lg-6">
+                    <div class="checklist-card">
+                        <div class="div-top">
+                            <h3>6. Sales & Growth Acceleration</h3>
+                            <a href="" class="apply-btn">Apply</a>
+                        </div>
+                        <ul>
+                            <li>Sales funnel design & optimization</li>
+                            <li>Customer acquisition strategies</li>
+                            <li>Lead generation systems</li>
+                            <li>Conversion rate improvement</li>
+                        </ul>
+                    </div>
+                </div>
+    
+                <div class="col-lg-6">
+                    <div class="checklist-card">
+                        <div class="div-top">
+                            <h3>7. Operations & Process Optimization</h3>
+                            <a href="" class="apply-btn">Apply</a>
+                        </div>
+                        <ul>
+                            <li>Business process structuring</li>
+                            <li>SOP development</li>
+                            <li>Automation & efficiency improvement</li>
+                            <li>Scaling operations without chaos</li>
+                        </ul>
+                    </div>
+                </div>
+    
+                <div class="col-lg-6">
+                    <div class="checklist-card">
+                        <div class="div-top">
+                            <h3>8. Technology & AI Enablement</h3>
+                            <a href="" class="apply-btn">Apply</a>
+                        </div>
+                        <ul>
+                            <li>Integrating AI into business workflows</li>
+                            <li>CRM, ERP & digital tools implementation</li>
+                            <li>Automation for productivity & scalability</li>
+                            <li>Tech strategy without unnecessary complexity</li>
+                        </ul>
+                    </div>
+                </div>
+    
+                <div class="col-lg-6">
+                    <div class="checklist-card">
+                        <div class="div-top">
+                            <h3>9. Leadership & Team Building</h3>
+                            <a href="" class="apply-btn">Apply</a>
+                        </div>
+                        <ul>
+                            <li>Founder mindset & decision-making</li>
+                            <li>Hiring strategies & team structuring</li>
+                            <li>Leadership development</li>
+                            <li>Culture building for long-term success</li>
+                        </ul>
+                    </div>
+                </div>
+    
+                <div class="col-lg-6">
+                    <div class="checklist-card">
+                        <div class="div-top">
+                            <h3>10. Scaling & Expansion Strategy</h3>
+                            <a href="" class="apply-btn">Apply</a>
+                        </div>
+                        <ul>
+                            <li>Business scaling roadmap</li>
+                            <li>Market expansion domestic & global</li>
+                            <li>Strategic partnerships & alliances</li>
+                            <li>Sustainable growth planning</li>
+                        </ul>
+                    </div>
+                </div>
+    
+                <div class="col-lg-6">
+                    <div class="checklist-card">
+                        <div class="div-top">
+                            <h3>11. Investor Readiness & Fundraising</h3>
+                            <a href="" class="apply-btn">Apply</a>
+                        </div>
+                        <ul>
+                            <li>Pitch deck creation & refinement</li>
+                            <li>Investor connect & positioning</li>
+                            <li>Valuation understanding</li>
+                            <li>Negotiation guidance</li>
+                        </ul>
+                    </div>
+                </div>
+    
+                <div class="col-lg-6">
+                    <div class="checklist-card">
+                        <div class="div-top">
+                            <h3>12. Turnaround & Business Transformation</h3>
+                            <a href="" class="apply-btn">Apply</a>
+                        </div>
+                        <ul>
+                            <li>Identifying gaps & inefficiencies</li>
+                            <li>Reviving struggling businesses</li>
+                            <li>Strategic restructuring</li>
+                            <li>Profitability recovery plans</li>
+                        </ul>
+                    </div>
+                </div>
+    
+            </div>
+    
+            <div class="row g-4 mt-4">
+                <div class="col-lg-6">
+                    <div class="checklist-card">
+                        <h3>Our Approach</h3>
                         <p>
-                            Analyze your business model, identify gaps, and strengthen your approach for better
-                            viability and profitability.
+                            We don’t just advise—we walk with you. Bizzcrate nurtures your business like a strategic
+                            partner who understands risks, supports decisions, and helps you build a strong foundation.
                         </p>
                     </div>
                 </div>
     
-                <!-- 2 -->
-                <div class="col-md-4 col-lg-3 col-sm-6 mb-4">
-                    <div class="feature-box1 text-center p-4 h-100">
-                        <div class="icon-box">
-                            <i class="bi bi-bullseye"></i>
-                        </div>
-                        <h4>Market Positioning</h4>
-                        <p>
-                            Understand your audience, competition, and value proposition to build stronger market relevance.
-                        </p>
-                    </div>
-                </div>
-    
-                <!-- 3 -->
-                <div class="col-md-4 col-lg-3 col-sm-6 mb-4">
-                    <div class="feature-box1 text-center p-4 h-100">
-                        <div class="icon-box">
-                            <i class="bi bi-cash-coin"></i>
-                        </div>
-                        <h4>Revenue Strategy</h4>
-                        <p>
-                            Improve pricing, sales planning, and monetization strategies to maximize business growth.
-                        </p>
-                    </div>
-                </div>
-    
-                <!-- 4 -->
-                <div class="col-md-4 col-lg-3 col-sm-6 mb-4">
-                    <div class="feature-box1 text-center p-4 h-100">
-                        <div class="icon-box">
-                            <i class="bi bi-diagram-3"></i>
-                        </div>
-                        <h4>Team & Operations Guidance</h4>
-                        <p>
-                            Get support on team structure, workflow improvement, and operational efficiency as you grow.
-                        </p>
-                    </div>
-                </div>
-    
-            </div>
-    
-        </div>
-    </section>
-    
-      <!-- Mentorship Process -->
-      <section class="section-padding bg-light py-5">
-        <div class="container text-center">
-            <h2 class="section-title">How the Mentorship Process Works</h2>
-            <p class="section-subtext">
-                A simple and structured process designed to help your business move from uncertainty to action.
-            </p>
-    
-            <div class="row mt-4">
-                <div class="col-md-3 col-sm-6 mb-4">
-                    <div class="step-box">
-                        1<br>
-                        Initial Assessment
-                    </div>
-                </div>
-    
-                <div class="col-md-3 col-sm-6 mb-4">
-                    <div class="step-box">
-                        2<br>
-                        Mentor Mapping
-                    </div>
-                </div>
-    
-                <div class="col-md-3 col-sm-6 mb-4">
-                    <div class="step-box">
-                        3<br>
-                        Strategic Sessions
-                    </div>
-                </div>
-    
-                <div class="col-md-3 col-sm-6 mb-4">
-                    <div class="step-box">
-                        4<br>
-                        Action &amp; Follow-up
+                <div class="col-lg-6">
+                    <div class="checklist-card">
+                        <h3>Outcome You Can Expect</h3>
+                        <ul>
+                            <li>Clear direction and confident decision-making</li>
+                            <li>Sustainable and profitable business models</li>
+                            <li>Faster growth with reduced trial-and-error</li>
+                            <li>Long-term scalability with strong foundations</li>
+                        </ul>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
-    
-      <!-- Benefits -->
-      <section class="section-padding bg-light py-5">
-        <div class="container text-center">
-            <h2 class="section-title">Key Benefits of Business Mentorship</h2>
-            <p class="section-subtext">
-                Mentorship is not just advice. It is a competitive advantage for serious businesses.
-            </p>
-    
-            <div class="row mt-4">
-    
-                <div class="col-md-4 col-sm-6 mb-4">
-                    <div class="why-card-box">
-                        <i class="bi bi-person-check"></i>
-                        <p>Learn From Real Experience</p>
-                    </div>
-                </div>
-    
-                <div class="col-md-4 col-sm-6 mb-4">
-                    <div class="why-card-box">
-                        <i class="bi bi-shield-check"></i>
-                        <p>Avoid Common Mistakes</p>
-                    </div>
-                </div>
-    
-                <div class="col-md-4 col-sm-6 mb-4">
-                    <div class="why-card-box">
-                        <i class="bi bi-patch-check"></i>
-                        <p>Improve Confidence</p>
-                    </div>
-                </div>
-    
-                <div class="col-md-4 col-sm-6 mb-4">
-                    <div class="why-card-box">
-                        <i class="bi bi-rocket-takeoff"></i>
-                        <p>Accelerate Growth</p>
-                    </div>
-                </div>
-    
-                <div class="col-md-4 col-sm-6 mb-4">
-                    <div class="why-card-box">
-                        <i class="bi bi-people"></i>
-                        <p>Strengthen Leadership</p>
-                    </div>
-                </div>
-    
-                <div class="col-md-4 col-sm-6 mb-4">
-                    <div class="why-card-box">
-                        <i class="bi bi-bar-chart-line"></i>
-                        <p>Build Investor Readiness</p>
-                    </div>
-                </div>
-    
-            </div>
-        </div>
-    </section>
-    
-      <!-- Who is this for -->
-      <section class="section-padding bg-light pt-0 py-5">
-        <div class="container text-center">
-    
-            <h2 class="section-title mb-2">Who Should Use This Service</h2>
-            <p class="section-subtext mb-4">
-                Our business mentorship service is ideal for multiple types of founders and businesses.
-            </p>
-    
-            <div class="row">
-    
-                <!-- 1 -->
-                <div class="col-md-4 col-6 mb-4">
-                    <div class="user-card">
-                        <i class="bi bi-rocket-takeoff"></i>
-                        <h5>Early-Stage Startups</h5>
-                    </div>
-                </div>
-    
-                <!-- 2 -->
-                <div class="col-md-4 col-6 mb-4">
-                    <div class="user-card">
-                        <i class="bi bi-bar-chart-steps"></i>
-                        <h5>Growing Businesses</h5>
-                    </div>
-                </div>
-    
-                <!-- 3 -->
-                <div class="col-md-4 col-6 mb-4">
-                    <div class="user-card">
-                        <i class="bi bi-arrow-repeat"></i>
-                        <h5>Businesses in Transition</h5>
-                    </div>
-                </div>
-    
-            </div>
-    
         </div>
     </section>
     
@@ -370,8 +395,8 @@
                             </h2>
                             <div id="faq1" class="accordion-collapse collapse show">
                                 <div class="accordion-body">
-                                    Business mentorship is expert guidance provided to founders and businesses to help them make
-                                    better strategic, operational, and growth-related decisions.
+                                    Business mentorship is expert guidance provided to founders and businesses to help them make better
+                                    strategic, operational, and growth-related decisions.
                                 </div>
                             </div>
                         </div>
@@ -380,13 +405,13 @@
                         <div class="accordion-item">
                             <h2 class="accordion-header">
                                 <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq2">
-                                    Who can benefit from mentorship?
+                                    Who should take business mentorship?
                                 </button>
                             </h2>
                             <div id="faq2" class="accordion-collapse collapse">
                                 <div class="accordion-body">
-                                    Startups, small businesses, founders, and even mature organizations can benefit from
-                                    mentorship depending on their business challenges and growth goals.
+                                    Startups, entrepreneurs, small businesses, and even established organizations looking to scale,
+                                    optimize, or transform their business can benefit from mentorship.
                                 </div>
                             </div>
                         </div>
@@ -395,13 +420,13 @@
                         <div class="accordion-item">
                             <h2 class="accordion-header">
                                 <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq3">
-                                    Is mentorship only for new businesses?
+                                    Is mentorship only for startups?
                                 </button>
                             </h2>
                             <div id="faq3" class="accordion-collapse collapse">
                                 <div class="accordion-body">
-                                    No. Mentorship is equally valuable for growing and established businesses that need strategic
-                                    clarity, restructuring, or expansion guidance.
+                                    No, mentorship is useful for all stages—from idea stage to scaling and even for businesses facing
+                                    challenges or needing restructuring.
                                 </div>
                             </div>
                         </div>
@@ -410,13 +435,72 @@
                         <div class="accordion-item">
                             <h2 class="accordion-header">
                                 <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq4">
-                                    Can mentorship help in fundraising preparation?
+                                    How does Bizzcrate mentorship work?
                                 </button>
                             </h2>
                             <div id="faq4" class="accordion-collapse collapse">
                                 <div class="accordion-body">
-                                    Yes. Mentorship can support you in refining your business narrative, strategy, and readiness
-                                    before approaching investors.
+                                    We connect you with experienced mentors for one-on-one sessions, strategy discussions, and continuous
+                                    guidance based on your business needs.
+                                </div>
+                            </div>
+                        </div>
+    
+                        <!-- 5 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq5">
+                                    Can mentorship help in business growth?
+                                </button>
+                            </h2>
+                            <div id="faq5" class="accordion-collapse collapse">
+                                <div class="accordion-body">
+                                    Yes, mentorship helps in improving decision-making, optimizing operations, increasing sales, and
+                                    accelerating business growth with proven strategies.
+                                </div>
+                            </div>
+                        </div>
+    
+                        <!-- 6 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq6">
+                                    Do you provide industry-specific mentors?
+                                </button>
+                            </h2>
+                            <div id="faq6" class="accordion-collapse collapse">
+                                <div class="accordion-body">
+                                    Yes, we provide access to domain-specific mentors who have real-world experience in your industry.
+                                </div>
+                            </div>
+                        </div>
+    
+                        <!-- 7 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq7">
+                                    Can mentorship help in fundraising?
+                                </button>
+                            </h2>
+                            <div id="faq7" class="accordion-collapse collapse">
+                                <div class="accordion-body">
+                                    Yes, we guide you in pitch deck preparation, investor readiness, valuation understanding,
+                                    and overall fundraising strategy.
+                                </div>
+                            </div>
+                        </div>
+    
+                        <!-- 8 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq8">
+                                    How do I get started with Bizzcrate mentorship?
+                                </button>
+                            </h2>
+                            <div id="faq8" class="accordion-collapse collapse">
+                                <div class="accordion-body">
+                                    You can get started by applying through our website or contacting our support team.
+                                    We will guide you through the onboarding and mentorship process.
                                 </div>
                             </div>
                         </div>
@@ -532,7 +616,8 @@
 
     <script src="js/bootstrap.bundle.min.js"></script>
     <script src="js/swiper-bundle.min.js"></script>
-    <script src="js/aos.js"></script>
+     <script src="js/aos.js"></script>
+    <script src="js/main.js"></script>
     <script>
         AOS.init();
     </script>

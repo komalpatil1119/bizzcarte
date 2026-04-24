@@ -18,58 +18,183 @@
 <body>
 
     <!-- HEADER -->
-    <nav class="navbar navbar-expand-lg bg-white sticky-top">
+    <nav class="navbar navbar-expand-lg bg-white sticky-top shadow-sm">
         <div class="container">
             <a class="navbar-brand logo-img" href="index.html">
-                <img src="img/logo.jpg" class="img-fluid">
+                <img src="img/logo.jpg" class="img-fluid" alt="Logo">
             </a>
-            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="nav">
                 <ul class="navbar-nav mx-auto">
-                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="products-and-services.html">Products & Services</a></li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item mega-dropdown">
+                        <a class="nav-link mega-toggle" href="#">Products & Services<i
+                                class="bi bi-chevron-down ms-1"></i></a>
+                        <div class="mega-menu shadow">
+                            <div class="row g-4">
+                                <div class="col-lg-3">
+                                    <button class="mega-title" type="button">FOR STARTUPS</button>
+                                    <h6 class="mega-heading">FOR STARTUPS</h6>
+                                    <ul class="mega-list">
+                                        <li><a href="idea-validation.html">Idea Validation</a></li>
+                                        <li><a href="business-incorporation.html">Business Incorporation</a></li>
+                                        <li><a href="business-mentorship.html">Business Mentorship</a></li>
+                                        <li><a href="investment-pitch-support.html">Investment Pitch Support</a></li>
+                                    </ul>
+                                </div>
+                                <div class="col-lg-3">
+                                    <button class="mega-title" type="button">FOR GROWING BUSINESSES</button>
+                                    <h6 class="mega-heading">FOR GROWING BUSINESSES</h6>
+                                    <ul class="mega-list">
+                                        <li><a href="#">Business Advisory</a></li>
+                                        <li><a href="#">Marketplace Platform</a></li>
+                                        <li><a href="#">Sales & Marketing</a></li>
+                                        <li><a href="#">Process Automation</a></li>
+                                    </ul>
+                                </div>
+                                <div class="col-lg-3">
+                                    <button class="mega-title" type="button">FOR MATURE ORGANIZATIONS</button>
+                                    <h6 class="mega-heading">FOR MATURE ORGANIZATIONS</h6>
+                                    <ul class="mega-list">
+                                        <li><a href="#">ERP Consulting</a></li>
+                                        <li><a href="#">Business Scaling</a></li>
+                                        <li><a href="#">Risk Management</a></li>
+                                        <li><a href="#">Performance Strategy</a></li>
+                                    </ul>
+                                </div>
+                                <div class="col-lg-3">
+                                    <button class="mega-title" type="button">INTEGRATED SERVICES</button>
+                                    <h6 class="mega-heading">INTEGRATED SERVICES</h6>
+
+                                    <div class="row">
+                                        <div class="col-7">
+                                            <ul class="mega-list">
+                                                <li><a href="#">Website Development</a></li>
+                                                <li><a href="#">Marketplace</a></li>
+                                                <li><a href="#">Digital Marketing</a></li>
+                                                <li><a href="#">Payment Gateway</a></li>
+                                            </ul>
+                                        </div>
+
+                                        <div class="col-5">
+                                            <ul class="mega-list">
+                                                <li><a href="#">CRM Solutions</a></li>
+                                                <li><a href="#">Cloud Support</a></li>
+                                                <li><a href="#">Mobile App</a></li>
+                                                <li><a href="#">IT Consulting</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
                     <li class="nav-item"><a class="nav-link" href="#">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Knowledge Centre</a></li>
                     <li class="nav-item"><a class="nav-link" href="#">Marketplace</a></li>
                     <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
                     <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
                 </ul>
-                <div class="d-flex gap-2">
+                <div class="d-flex gap-2 mt-3 mt-lg-0 flex-column flex-lg-row">
                     <button class="btn btn-light">Login</button>
                     <button class="btn btn-primary">Start Free</button>
                 </div>
             </div>
         </div>
     </nav>
+    <section class="banner-section">
+        <img src="img/b11.png" alt="Banner" class="img-fluid w-100">
+    </section>
+  
+    <section class="mentorship-section pt-0 py-5">
+        <div class="container">
+            <div class="row row-box align-items-center">
 
+                <!-- 1 -->
+                <div class="col-md-2 col-6 feature-item1">
+                    <div class="icon">👥</div>
+                    <h6>Learn from Experienced Minds</h6>
+                    <p>
+                        Tap into the knowledge of entrepreneurs, professors,
+                        leaders and CXOs who have built, scaled and transformed businesses.
+                    </p>
+                </div>
+
+                <!-- 2 -->
+                <div class="col-md-2 col-6 feature-item1">
+                    <div class="icon">📈</div>
+                    <h6>Real-World Insights</h6>
+                    <p>
+                        Get practical advice based on real-world challenges,
+                        failures and success stories.
+                    </p>
+                </div>
+
+                <!-- 3 -->
+                <div class="col-md-2 col-6 feature-item1">
+                    <div class="icon">⭐</div>
+                    <h6>Domain-Specific Guidance</h6>
+                    <p>
+                        Receive mentorship across key areas of business tailored to your unique needs.
+                    </p>
+                </div>
+
+                <!-- 4 -->
+                <div class="col-md-2 col-6 feature-item1">
+                    <div class="icon">🤝</div>
+                    <h6>Build, Scale & Sustain</h6>
+                    <p>
+                        Strengthen your strategy, improve execution and build a business
+                        that is profitable, sustainable and future-ready.
+                    </p>
+                </div>
+
+                <!-- Quote Box -->
+                <div class="col-md-4">
+                    <div class="quote-box">
+                        <p class="quote">
+                            “Behind every successful business is the right mentor.”
+                        </p>
+                        <p class="highlight">
+                            Let’s build your success story together.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
     <!-- HERO -->
-    <section class="hero">
+    <!-- <section class="hero">
         <div class="container">
             <div class="row align-items-center">
                 <div class="col-lg-6 banner-text text-center text-lg-start" data-aos="fade-up">
                     <h1 class="mb-3">Bizzcrate – Your AI-Powered
                         Business Growth Ecosystem</h1>
-                        <div class="row text-center">
-                            <div class="col-md-3">
-                                <div class="banner-box">
-                                    <i class="bi bi-tools"></i>
-                                    <h4>Build Bold</h4>
-                                </div>
+                    <div class="row text-center">
+                        <div class="col-md-3">
+                            <div class="banner-box">
+                                <i class="bi bi-tools"></i>
+                                <h4>Build Bold</h4>
                             </div>
-                            <div class="col-md-3 ">
-                                <div class="banner-box">
-                                    <i class="bi bi-graph-up-arrow"></i>
-                                    <h4>Scale Smart</h4>
-                                </div>
+                        </div>
+                        <div class="col-md-3 ">
+                            <div class="banner-box">
+                                <i class="bi bi-graph-up-arrow"></i>
+                                <h4>Scale Smart</h4>
                             </div>
-                            <div class="col-md-3 ">
-                                <div class="banner-box">
-                                    <i class="bi bi-arrow-repeat"></i>
-                                    <h4>Transform Fast</h4>
-                                </div>
-                            </div>                
-                        </div>                    
+                        </div>
+                        <div class="col-md-3 ">
+                            <div class="banner-box">
+                                <i class="bi bi-arrow-repeat"></i>
+                                <h4>Transform Fast</h4>
+                            </div>
+                        </div>
+                    </div>
                     <p class="mt-3">
                         Bizzcrate is a next-generation, AI-driven virtual incubation platform designed to support
                         businesses at every stage of their journey—from idea to expansion and beyond. Whether
@@ -85,7 +210,7 @@
                 </div>
             </div>
         </div>
-    </section>
+    </section> -->
 
     <!-- PROBLEM -->
     <section class="section text-center" id="products1">
@@ -94,7 +219,7 @@
                 Business faces numerous challenges that <br>
                 impede their success.
             </h2>
-    
+
             <div class="row mt-4 g-4">
                 <div class="col-md-3" data-aos="fade-up">
                     <div class="card-box p-3 h-100">
@@ -160,38 +285,38 @@
                         </div>
                     </div>
                 </div>
-    
+
             </div>
         </div>
     </section>
-  <!-- SOLUTION -->
-  <section class="section bg-light">
-    <div class="container">
+    <!-- SOLUTION -->
+    <section class="section bg-light">
+        <div class="container">
 
-        <div class="row justify-content-center align-items-center ">
-            <div class="col-lg-5 position-relative" data-aos="zoom-in">
-                <div class="img-div">
-                    <img src="img/operating-system.png" class="img-fluid" />
+            <div class="row justify-content-center align-items-center ">
+                <div class="col-lg-5 position-relative" data-aos="zoom-in">
+                    <div class="img-div">
+                        <img src="img/operating-system.png" class="img-fluid" />
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <h2 class=" mb-3 text-start" data-aos="fade-up">
+                        Your AI-Powered Business Operating System
+                    </h2>
+                    <ul class="list-unstyled text-start" data-aos="fade-up">
+                        <li class="mb-2">✔ Manage operations</li>
+                        <li class="mb-2">✔ Automate tasks</li>
+                        <li class="mb-2">✔ Get expert help</li>
+                        <li class="mb-2">✔ Scale confidently</li>
+                    </ul>
+                    <a href="" class="text-start">Read More</a>
                 </div>
             </div>
-            <div class="col-md-6">
-                <h2 class=" mb-3 text-start" data-aos="fade-up">
-                    Your AI-Powered Business Operating System
-                </h2>
-                <ul class="list-unstyled text-start" data-aos="fade-up">
-                    <li class="mb-2">✔ Manage operations</li>
-                    <li class="mb-2">✔ Automate tasks</li>
-                    <li class="mb-2">✔ Get expert help</li>
-                    <li class="mb-2">✔ Scale confidently</li>
-                </ul>
-                <a href="" class="text-start">Read More</a>
-            </div>
+
         </div>
+    </section>
 
-    </div>
-</section>
 
-   
     <section class="section text-center" id="products">
         <div class="container">
             <h2>Running a business shouldn’t be this hard</h2>
@@ -248,7 +373,7 @@
             <span class="tag">FOR STARTUPS</span>
             <h2 class="mt-3">From Idea to Execution</h2>
             <p class="sub-text">
-                Turn your vision into a structured, investor-ready business with expert guidance 
+                Turn your vision into a structured, investor-ready business with expert guidance
                 and AI-powered tools every step of the way.
             </p>
             <div class="row mt-4">
@@ -287,16 +412,17 @@
                         <img src="img/investment-pitch-support.png" alt="">
                         <div class="">
                             <h5>Investment Pitch Support</h5>
-                            <p>Build compelling, investor-ready decks and presentations that attract the right capital.</p>
+                            <p>Build compelling, investor-ready decks and presentations that attract the right capital.
+                            </p>
                             <a href="investment-pitch-support.html">Read more</a>
                         </div>
                     </div>
-                </div>    
+                </div>
             </div>
         </div>
     </section>
 
-  
+
     <!-- MODULES -->
     <section class="section card-section">
         <div class="container text-center">
@@ -341,23 +467,23 @@
             </div>
         </div>
     </section>
-    
+
     <section class="startup-section py-5">
         <div class="container">
-    
+
             <!-- Top Label -->
             <span class="tag">FOR GROWING BUSINESSES</span>
-    
+
             <!-- Heading -->
             <h2 class=" mt-3">Scale with Confidence</h2>
-    
+
             <!-- Subheading -->
             <p class="sub-text">
                 Once you've found your footing, the real challenge is scaling sustainably. Bizzcrate
                 delivers the strategic horsepower, compliance backbone, and market intelligence you
                 need to grow without growing pains.
             </p>
-    
+
             <!-- Features Row -->
             <div class="row g-4">
                 <div class="col-md-6 col-lg-3">
@@ -408,51 +534,52 @@
                         </p>
                     </div>
                 </div>
-    
+
             </div>
         </div>
     </section>
     <section class="startup-section py-5" style="background: #fff;">
         <div class="container">
-    
+
             <!-- Top Label -->
-           
+
             <!-- Features Row -->
             <div class="row g-4">
                 <div class="col-md-5 col-12" data-aos="fade-left">
                     <span class="tag">CORE TECHNOLOGY</span>
                     <h2 class=" mt-3">Unified AI-Powered ERP Platform</h2>
                     <p class="sub-text">
-                        At the heart of Bizzcrate is a powerful, all-in-one ERP engineered to manage your entire business from a single intelligent dashboard. One platform.
+                        At the heart of Bizzcrate is a powerful, all-in-one ERP engineered to manage your entire
+                        business from a single intelligent dashboard. One platform.
                         Complete control. Total visibility.
-                    </p>    
+                    </p>
                 </div>
                 <div class="col-md-7 col-12">
                     <div class="growth-card1 h-100" data-aos="fade-right">
-                       <img src="img/unified-ai-powered.png" class="img-fluid">
+                        <img src="img/unified-ai-powered.png" class="img-fluid">
                     </div>
                 </div>
-    
+
             </div>
         </div>
     </section>
     <section class="reinvent-section">
         <div class="container">
             <div class="row align-items-center">
-    
+
                 <!-- Left Content -->
                 <div class="col-lg-7">
                     <div class="content-wrap">
                         <span class="top-badge">FOR MATURE ORGANIZATIONS</span>
-    
+
                         <h2 class="">Reinvent &amp; Revive</h2>
-    
+
                         <p class="main-desc">
                             Markets evolve. Technologies disrupt. Customer expectations shift. Bizzcrate helps
                             established organizations stay relevant, resilient, and ready for whatever comes next—
                             with structured diagnostics, digital transformation, and decisive repositioning strategies.
                         </p>
-    
+
                         <div class="service-card">
                             <h4>Business Evaluation &amp; Diagnostics</h4>
                             <p>
@@ -460,7 +587,7 @@
                                 risks, and untapped growth opportunities.
                             </p>
                         </div>
-    
+
                         <div class="service-card">
                             <h4>Operational &amp; Structural Renovation</h4>
                             <p>
@@ -468,7 +595,7 @@
                                 smarter in today's environment.
                             </p>
                         </div>
-    
+
                         <div class="service-card">
                             <h4>Digital Transformation Support</h4>
                             <p>
@@ -476,7 +603,7 @@
                                 operational core.
                             </p>
                         </div>
-    
+
                         <div class="service-card">
                             <h4>Turnaround Strategy &amp; Repositioning</h4>
                             <p>
@@ -486,14 +613,14 @@
                         </div>
                     </div>
                 </div>
-    
+
                 <!-- Right Image -->
                 <div class="col-lg-5">
                     <div class="image-wrap1">
                         <img src="img/img1.jpg" alt="Reinvent and Revive" class="img-fluid rounded">
                     </div>
                 </div>
-    
+
             </div>
         </div>
     </section>
@@ -565,15 +692,15 @@
     <section class="integrated-services py-5">
         <div class="container">
             <span class="tag">INTEGRATED SERVICES</span>
-    
+
             <h2 class="service-heading mt-3">Everything Your Business Needs — Under One Roof</h2>
-    
+
             <p class="service-text mt-2">
                 Bizzcrate is more than a platform—it’s a complete business support ecosystem.
                 From physical infrastructure to digital operations, from entry-level staffing
                 to C-suite advisory, we eliminate the need to manage multiple vendors and fragmented solutions.
             </p>
-    
+
             <div class="row mt-0 g-3">
                 <div class="col-md-4 col-6">
                     <div class="service-box">
@@ -588,7 +715,7 @@
                         <a href="">Read more</a>
                     </div>
                 </div>
-                 <div class="col-md-4 col-6">
+                <div class="col-md-4 col-6">
                     <div class="service-box">
                         <div class="service-icon">
                             <i class="bi bi-mortarboard"></i>
@@ -601,7 +728,7 @@
                         <a href="">Read more</a>
                     </div>
                 </div>
-                 <div class="col-md-4 col-6">
+                <div class="col-md-4 col-6">
                     <div class="service-box">
                         <div class="service-icon">
                             <i class="bi bi-people"></i>
@@ -614,7 +741,7 @@
                         <a href="">Read more</a>
                     </div>
                 </div>
-                 <div class="col-md-4 col-6">
+                <div class="col-md-4 col-6">
                     <div class="service-box">
                         <div class="service-icon">
                             <i class="bi bi-cloud"></i>
@@ -627,7 +754,7 @@
                         <a href="">Read more</a>
                     </div>
                 </div>
-                 <div class="col-md-4 col-6">
+                <div class="col-md-4 col-6">
                     <div class="service-box">
                         <div class="service-icon">
                             <i class="bi bi-megaphone"></i>
@@ -640,7 +767,7 @@
                         <a href="">Read more</a>
                     </div>
                 </div>
-                 <div class="col-md-4 col-6">
+                <div class="col-md-4 col-6">
                     <div class="service-box">
                         <div class="service-icon">
                             <i class="bi bi-briefcase"></i>
@@ -653,7 +780,7 @@
                         <a href="">Read more</a>
                     </div>
                 </div>
-    
+
             </div>
         </div>
     </section>
@@ -683,9 +810,9 @@
     <section class="why-bizzcrate py-5">
         <div class="container">
             <span class="tag">OUR EDGE</span>
-    
+
             <h2 class=" mt-3">Why Bizzcrate?</h2>
-    
+
             <div class="row mt-2 g-4">
                 <div class="col-md-6 col-lg-4">
                     <div class="why-card h-100">
@@ -741,94 +868,94 @@
                         </p>
                     </div>
                 </div>
-    
+
             </div>
         </div>
     </section>
     <section class="testimonial-section bg-light">
         <div class="container-fluid px-lg-5 px-3">
             <h2 class="mb-4 text-center">Our Testimonials</h2>
-          <div class="testimonial-slider-wrap">
-            <div class="swiper testimonialSwiper">
-              <div class="swiper-wrapper">
-      
-                <div class="swiper-slide">
-                  <div class="testimonial-card active-card">
-                    <div class="testimonial-img-box">
-                      <img src="img/massimiliano.jpg" alt="Massimiliano Cominelli">
+            <div class="testimonial-slider-wrap">
+                <div class="swiper testimonialSwiper">
+                    <div class="swiper-wrapper">
+
+                        <div class="swiper-slide">
+                            <div class="testimonial-card active-card">
+                                <div class="testimonial-img-box">
+                                    <img src="img/massimiliano.jpg" alt="Massimiliano Cominelli">
+                                </div>
+                                <div class="testimonial-content">
+                                    <h3>Massimiliano Cominelli</h3>
+                                    <div class="location">Tattile, Italy</div>
+                                    <p>
+                                        In just a few words, I'd like to convey my thoughts on BIZZCRATE.
+                                        The leadership team demonstrates a high level of professionalism
+                                        while fostering individual growth and meaningful collaboration.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <div class="testimonial-card">
+                                <div class="testimonial-img-box">
+                                    <img src="img/kusum.jpg" alt="Kusum Mg">
+                                </div>
+                                <div class="testimonial-content">
+                                    <h3>Kusum Mg</h3>
+                                    <div class="location">https://dfswt.org , India</div>
+                                    <p>
+                                        DFSWT, a new nonprofit organization, is committed to empowering women
+                                        through complimentary training initiatives encompassing entrepreneurship,
+                                        business, and social growth.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <div class="testimonial-card">
+                                <div class="testimonial-img-box">
+                                    <img src="img/mike.jpg" alt="Mike Wang">
+                                </div>
+                                <div class="testimonial-content">
+                                    <h3>Mike Wang</h3>
+                                    <div class="location">https://www.leekgotech.com/ China</div>
+                                    <p>
+                                        As a biometric manufacturing company with a presence in over 60 countries,
+                                        we have seamlessly integrated Bizzcrate's cloud-based software with our devices
+                                        for greater efficiency and smooth operations.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <div class="testimonial-card">
+                                <div class="testimonial-img-box">
+                                    <img src="img/kusum.jpg" alt="Kusum Mg">
+                                </div>
+                                <div class="testimonial-content">
+                                    <h3>Kusum Mg</h3>
+                                    <div class="location">https://dfswt.org , India</div>
+                                    <p>
+                                        DFSWT, a new nonprofit organization, is committed to empowering women
+                                        through complimentary training initiatives encompassing entrepreneurship,
+                                        business, and social growth.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
                     </div>
-                    <div class="testimonial-content">
-                      <h3>Massimiliano Cominelli</h3>
-                      <div class="location">Tattile, Italy</div>
-                      <p>
-                        In just a few words, I'd like to convey my thoughts on BIZZCRATE.
-                        The leadership team demonstrates a high level of professionalism
-                        while fostering individual growth and meaningful collaboration.
-                      </p>
-                    </div>
-                  </div>
+
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-pagination"></div>
                 </div>
-      
-                <div class="swiper-slide">
-                  <div class="testimonial-card">
-                    <div class="testimonial-img-box">
-                      <img src="img/kusum.jpg" alt="Kusum Mg">
-                    </div>
-                    <div class="testimonial-content">
-                      <h3>Kusum Mg</h3>
-                      <div class="location">https://dfswt.org , India</div>
-                      <p>
-                        DFSWT, a new nonprofit organization, is committed to empowering women
-                        through complimentary training initiatives encompassing entrepreneurship,
-                        business, and social growth.
-                      </p>
-                    </div>
-                  </div>
-                </div>
-      
-                <div class="swiper-slide">
-                  <div class="testimonial-card">
-                    <div class="testimonial-img-box">
-                      <img src="img/mike.jpg" alt="Mike Wang">
-                    </div>
-                    <div class="testimonial-content">
-                      <h3>Mike Wang</h3>
-                      <div class="location">https://www.leekgotech.com/ China</div>
-                      <p>
-                        As a biometric manufacturing company with a presence in over 60 countries,
-                        we have seamlessly integrated Bizzcrate's cloud-based software with our devices
-                        for greater efficiency and smooth operations.
-                      </p>
-                    </div>
-                  </div>
-                </div>
-      
-                <div class="swiper-slide">
-                    <div class="testimonial-card">
-                      <div class="testimonial-img-box">
-                        <img src="img/kusum.jpg" alt="Kusum Mg">
-                      </div>
-                      <div class="testimonial-content">
-                        <h3>Kusum Mg</h3>
-                        <div class="location">https://dfswt.org , India</div>
-                        <p>
-                          DFSWT, a new nonprofit organization, is committed to empowering women
-                          through complimentary training initiatives encompassing entrepreneurship,
-                          business, and social growth.
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-      
-              </div>
-      
-              <div class="swiper-button-prev"></div>
-              <div class="swiper-button-next"></div>
-              <div class="swiper-pagination"></div>
             </div>
-          </div>
         </div>
-      </section>
+    </section>
     <!-- PRICING -->
     <section class="section text-center" id="pricing">
         <div class="container">
@@ -859,8 +986,8 @@
             <p class="mt-3">No hidden charges • Cancel anytime</p>
         </div>
     </section>
-  
-       <section class="everything bg-light py-5" id="marketplace">
+
+    <section class="everything bg-light py-5" id="marketplace">
         <div class="container">
             <div class="row align-items-center g-5">
                 <div class="col-lg-6">
@@ -901,8 +1028,8 @@
             </div>
         </div>
     </section>
-     <!-- CTA -->
-     <section class="cta text-center">
+    <!-- CTA -->
+    <section class="cta text-center">
         <h2>Ready to simplify and scale your business?</h2>
         <button class="btn btn-primary mt-3">Start Free</button>
         <button class="btn btn-light mt-3">Talk to Expert</button>
@@ -911,34 +1038,34 @@
         <div class="container">
             <h2 class="client-title">Our Clients</h2>
             <p class="client-subtitle">Trusted by growing businesses and global partners</p>
-    
+
             <div class="swiper clientSlider">
                 <div class="swiper-wrapper">
-    
+
                     <div class="swiper-slide">
                         <div class="client-box">
                             <img src="img/c1.jpeg" alt="Client 1">
                         </div>
                     </div>
-    
+
                     <div class="swiper-slide">
                         <div class="client-box">
                             <img src="img/c2.jpeg" alt="Client 2">
                         </div>
                     </div>
-    
+
                     <div class="swiper-slide">
                         <div class="client-box">
                             <img src="img/c3.jpeg" alt="Client 3">
                         </div>
                     </div>
-    
+
                     <div class="swiper-slide">
                         <div class="client-box">
                             <img src="img/c4.jpeg" alt="Client 4">
                         </div>
                     </div>
-    
+
                 </div>
             </div>
         </div>
@@ -947,7 +1074,7 @@
     <footer class="footer-main">
         <div class="container">
             <div class="row">
-    
+
                 <!-- Product -->
                 <div class="col-lg-3 col-6 mb-2">
                     <h5 class="footer-title">Product</h5>
@@ -958,7 +1085,7 @@
                         <li><a href="#">Integrations</a></li>
                     </ul>
                 </div>
-    
+
                 <!-- Company -->
                 <div class="col-lg-3 col-6 mb-2">
                     <h5 class="footer-title">Company</h5>
@@ -969,7 +1096,7 @@
                         <li><a href="#">Contact</a></li>
                     </ul>
                 </div>
-    
+
                 <!-- Resources -->
                 <div class="col-lg-3 col-6 mb-2">
                     <h5 class="footer-title">Resources</h5>
@@ -977,40 +1104,40 @@
                         <li><a href="#">Blog</a></li>
                         <li><a href="#">Case Studies</a></li>
                         <li><a href="#">Documentation</a></li>
-                        <li><a href="#">Support</a></li>
+                        <li><a href="support.html">Support</a></li>
                     </ul>
                 </div>
-    
+
                 <!-- Legal -->
                 <div class="col-lg-3 col-6 mb-2">
                     <h5 class="footer-title">Legal</h5>
                     <ul class="footer-links">
-                        <li><a href="#">Privacy Policy</a></li>
-                        <li><a href="#">Terms & Conditions</a></li>
-                        <li><a href="#">Compliance</a></li>
-                        <li><a href="#">Security</a></li>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="terms-and-conditions.html">Terms & Conditions</a></li>
+                        <li><a href="compliance.html">Compliance</a></li>
+                        <li><a href="security.html">Security</a></li>
                     </ul>
                 </div>
-    
+
             </div>
-    
+
             <hr class="footer-divider">
-    
+
             <div class="row align-items-center">
-    
+
                 <!-- Contact Info -->
                 <div class="col-lg-4 text-lg-start  mb-3">
                     <p class="footer-contact">
-                        <i class="bi bi-telephone-fill"></i> +91 9876543210                      
+                        <i class="bi bi-telephone-fill"></i> +91 9876543210
                     </p>
                     <p class="footer-contact">
-                        <i class="bi bi-envelope-fill"></i> info@bizzcrate.com                   
+                        <i class="bi bi-envelope-fill"></i> info@bizzcrate.com
                     </p>
                     <p class="footer-address">
                         <i class="bi bi-geo-alt-fill"></i> Navi Mumbai, Maharashtra, India
                     </p>
                 </div>
-    
+
                 <!-- Social Icons -->
                 <div class="col-lg-4 text-center mb-3">
                     <div class="footer-social">
@@ -1020,7 +1147,7 @@
                         <a href="#"><i class="bi bi-instagram"></i></a>
                     </div>
                 </div>
-    
+
                 <!-- Govt Badges -->
                 <div class="col-lg-4 text-lg-end text-center mb-3">
                     <div class="footer-badges">
@@ -1028,9 +1155,9 @@
                         <img src="badge2.png" alt="Startup India">
                     </div>
                 </div>
-    
+
             </div>
-    
+
             <div class="footer-bottom text-center">
                 <p>© 2026 BIZZCRATE. All rights reserved.</p>
             </div>
@@ -1045,92 +1172,94 @@
     <script src="js/bootstrap.bundle.min.js"></script>
     <script src="js/swiper-bundle.min.js"></script>
     <script src="js/aos.js"></script>
+    <script src="js/main.js"></script>
     <script>
         AOS.init();
     </script>
-  <script>
-    const swiper = new Swiper(".testimonialSwiper", {
-      loop: true,
-      speed: 900,
-      spaceBetween: 30,
-      autoplay: {
-        delay: 2500,
-        disableOnInteraction: false,
-        pauseOnMouseEnter: true
-      },
-      slidesPerView: 1,
-      navigation: {
-        nextEl: ".swiper-button-next",
-        prevEl: ".swiper-button-prev"
-      },
-      pagination: {
-        el: ".swiper-pagination",
-        clickable: true
-      },
-      breakpoints: {
-        768: {
-          slidesPerView: 2,
-          spaceBetween: 25
-        },
-        1200: {
-          slidesPerView: 3,
-          spaceBetween: 30
-        }
-      },
-      on: {
-        init: function () {
-          updateActiveCard(this);
-        },
-        slideChangeTransitionEnd: function () {
-          updateActiveCard(this);
-        }
-      }
-    });
-  
-    function updateActiveCard(swiperInstance) {
-      document.querySelectorAll(".testimonial-card").forEach(card => {
-        card.classList.remove("active-card");
-      });
-  
-      const activeSlide = swiperInstance.slides[swiperInstance.activeIndex];
-      if (activeSlide) {
-        const activeCard = activeSlide.querySelector(".testimonial-card");
-        if (activeCard) {
-          activeCard.classList.add("active-card");
-        }
-      }
-    }
-  </script>
-  <script>
-    var swiper1 = new Swiper(".clientSlider", {
-        loop: true,
-        speed: 2500,
-        spaceBetween: 20,
-        autoplay: {
-            delay: 0,
-            disableOnInteraction: false
-        },
-        freeMode: true,
-        grabCursor: true,
-        breakpoints: {
-            0: {
-                slidesPerView: 2
+
+    <script>
+        const swiper = new Swiper(".testimonialSwiper", {
+            loop: true,
+            speed: 900,
+            spaceBetween: 30,
+            autoplay: {
+                delay: 2500,
+                disableOnInteraction: false,
+                pauseOnMouseEnter: true
             },
-            576: {
-                slidesPerView: 3
+            slidesPerView: 1,
+            navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev"
             },
-            768: {
-                slidesPerView: 4
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true
             },
-            992: {
-                slidesPerView: 4
+            breakpoints: {
+                768: {
+                    slidesPerView: 2,
+                    spaceBetween: 25
+                },
+                1200: {
+                    slidesPerView: 3,
+                    spaceBetween: 30
+                }
             },
-            1200: {
-                slidesPerView: 4
+            on: {
+                init: function () {
+                    updateActiveCard(this);
+                },
+                slideChangeTransitionEnd: function () {
+                    updateActiveCard(this);
+                }
+            }
+        });
+
+        function updateActiveCard(swiperInstance) {
+            document.querySelectorAll(".testimonial-card").forEach(card => {
+                card.classList.remove("active-card");
+            });
+
+            const activeSlide = swiperInstance.slides[swiperInstance.activeIndex];
+            if (activeSlide) {
+                const activeCard = activeSlide.querySelector(".testimonial-card");
+                if (activeCard) {
+                    activeCard.classList.add("active-card");
+                }
             }
         }
-    });
-</script>
+    </script>
+    <script>
+        var swiper1 = new Swiper(".clientSlider", {
+            loop: true,
+            speed: 2500,
+            spaceBetween: 20,
+            autoplay: {
+                delay: 0,
+                disableOnInteraction: false
+            },
+            freeMode: true,
+            grabCursor: true,
+            breakpoints: {
+                0: {
+                    slidesPerView: 2
+                },
+                576: {
+                    slidesPerView: 3
+                },
+                768: {
+                    slidesPerView: 4
+                },
+                992: {
+                    slidesPerView: 4
+                },
+                1200: {
+                    slidesPerView: 4
+                }
+            }
+        });
+    </script>
 </body>
 
 </html>

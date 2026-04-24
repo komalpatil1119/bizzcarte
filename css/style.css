@@ -1013,7 +1013,7 @@ textarea.form-control {
 }
 .div-top{
   display: flex;
-    justify-content: space-around;
+  justify-content: space-between;
 }
 .btn-outline-light:hover {
   background: #fff;
@@ -1255,6 +1255,238 @@ textarea.form-control {
   margin-bottom:0;
   color:#6b7280;
   line-height:1.7;
+}
+.mega-dropdown {
+  position: static;
+}
+
+.mega-menu {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 100%;
+  width: 100%;
+  background: #fff;
+  padding: 30px 60px;
+  display: none;
+  z-index: 9999;
+  border-top: 1px solid #eee;
+}
+
+.mega-heading {
+  font-size: 14px;
+  font-weight: 700;
+  color: #0d6efd;
+  margin-bottom: 15px;
+}
+
+.mega-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.mega-list li {
+  margin-bottom: 10px;
+}
+
+.mega-list li a {
+  text-decoration: none;
+  color: #333;
+  font-size: 15px;
+}
+
+.mega-list li a:hover {
+  color: #0d6efd;
+}
+.privacy-policy-section {
+  background: #f8fafc;
+}
+
+.policy-content {
+  max-width: 950px;
+  margin: 0 auto;
+}
+
+.policy-box {
+  background: #fff;
+  padding: 25px 28px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  border-left: 4px solid #0d6efd;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+}
+
+.policy-box h4 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #0a2540;
+  margin-top: 10px;
+  margin-bottom: 0px;
+}
+
+.policy-box p {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #555;
+  margin-bottom: 0;
+}
+.mentorship-section {
+  background: #f8fafc;
+}
+
+.feature-item1 {
+  text-align: left;
+  padding: 10px 15px;
+  border-right: 1px solid #ddd;
+}
+
+.feature-item1:last-child {
+  border-right: none;
+}
+
+.feature-item1 .icon {
+  font-size: 28px;
+  margin-bottom: 10px;
+  color: #2d6a4f;
+}
+
+.feature-item1 h6 {
+  font-weight: 700;
+  font-size: 14px;
+  margin-bottom: 8px;
+  color: #1b4332;
+}
+
+.feature-item1 p {
+  font-size: 11px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Quote box */
+.quote-box {
+  background: linear-gradient(135deg, #0a2540, #1b4332);
+  color: #fff;
+  padding: 25px;
+  border-radius: 15px;
+}
+
+.quote-box .quote {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.quote-box .highlight {
+  color: #90ee90;
+  font-weight: 500;
+}
+.row-box{
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: rgba(99, 99, 99, 0.2) 0px 1px 8px 0px;
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+  .feature-item1 {
+      border-right: none;
+      margin-bottom: 20px;
+  }
+}
+@media (max-width: 767px) {
+  .policy-box {
+      padding: 20px;
+  }
+
+  .policy-box h4 {
+      font-size: 18px;
+  }
+}
+/* Desktop */
+@media (min-width: 992px) {
+  .mega-dropdown:hover .mega-menu,
+  .mega-dropdown.open .mega-menu {
+      display: block;
+  }
+
+  .mega-title {
+      display: none;
+  }
+
+  .mega-list {
+      display: block !important;
+  }
+
+  .mega-menu::before {
+      content: "";
+      position: absolute;
+      top: -25px;
+      left: 0;
+      width: 100%;
+      height: 25px;
+      background: transparent;
+  }
+}
+
+@media (max-width: 991px) {
+  .mega-menu {
+      position: static;
+      padding: 10px 0;
+      box-shadow: none !important;
+      border-top: 1px solid #eee;
+  }
+  .navbar.sticky-top {
+    position: sticky !important;
+    top: 0;
+    z-index: 99999;
+    background: #fff;
+}
+  .mega-dropdown.open .mega-menu {
+      display: block;
+  }
+
+  .mega-title {
+    width: 100%;
+    border: 0;
+    background: #fff;
+    padding: 0px 10px;
+    margin-bottom: 0px;
+    text-align: left;
+    font-size: 15px;
+    font-weight: 400;
+    color: #595959;
+    border-radius: 6px;
+    text-transform: capitalize;
+  }
+  .mega-toggle i {
+    transition: 0.3s;
+    font-size: 13px;
+}
+.mega-menu .col-lg-3{
+  margin-top: 10px;
+}
+
+.mega-dropdown.open .mega-toggle i {
+    transform: rotate(180deg);
+}
+  .mega-heading {
+      display: none;
+  }
+
+  .mega-list {
+      display: none;
+      padding: 8px 15px 15px;
+  }
+
+  .mega-list.show {
+      display: block;
+  }
+
+  .navbar .btn {
+      width: 100%;
+  }
 }
 @media (max-width:767px){
   .checklist-card{

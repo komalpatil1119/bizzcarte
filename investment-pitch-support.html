@@ -18,24 +18,87 @@
 <body>
 
     <!-- HEADER -->
-    <nav class="navbar navbar-expand-lg bg-white sticky-top">
-        <div class="container">
+    <nav class="navbar navbar-expand-lg bg-white sticky-top shadow-sm">
+        <div class="container">    
             <a class="navbar-brand logo-img" href="index.html">
-                <img src="img/logo.jpg" class="img-fluid">
-            </a>
-            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+                <img src="img/logo.jpg" class="img-fluid" alt="Logo">
+            </a>    
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
                 <span class="navbar-toggler-icon"></span>
-            </button>
+            </button>    
             <div class="collapse navbar-collapse" id="nav">
-                <ul class="navbar-nav mx-auto">
-                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="products-and-services.html">Products & Services</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#">Pricing</a></li>
+                <ul class="navbar-nav mx-auto">    
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item mega-dropdown">
+                        <a class="nav-link mega-toggle" href="#">Products & Services<i class="bi bi-chevron-down ms-1"></i></a>    
+                        <div class="mega-menu shadow">
+                            <div class="row g-4">    
+                                <div class="col-lg-3">
+                                    <button class="mega-title" type="button">FOR STARTUPS</button>
+                                    <h6 class="mega-heading">FOR STARTUPS</h6>    
+                                    <ul class="mega-list">
+                                        <li><a href="idea-validation.html">Idea Validation</a></li>
+                                        <li><a href="business-incorporation.html">Business Incorporation</a></li>
+                                        <li><a href="business-mentorship.html">Business Mentorship</a></li>
+                                        <li><a href="investment-pitch-support.html">Investment Pitch Support</a></li>
+                                    </ul>
+                                </div>    
+                                <div class="col-lg-3">
+                                    <button class="mega-title" type="button">FOR GROWING BUSINESSES</button>
+                                    <h6 class="mega-heading">FOR GROWING BUSINESSES</h6>    
+                                    <ul class="mega-list">
+                                        <li><a href="#">Business Advisory</a></li>
+                                        <li><a href="#">Marketplace Platform</a></li>
+                                        <li><a href="#">Sales & Marketing</a></li>
+                                        <li><a href="#">Process Automation</a></li>
+                                    </ul>
+                                </div>    
+                                <div class="col-lg-3">
+                                    <button class="mega-title" type="button">FOR MATURE ORGANIZATIONS</button>
+                                    <h6 class="mega-heading">FOR MATURE ORGANIZATIONS</h6>    
+                                    <ul class="mega-list">
+                                        <li><a href="#">ERP Consulting</a></li>
+                                        <li><a href="#">Business Scaling</a></li>
+                                        <li><a href="#">Risk Management</a></li>
+                                        <li><a href="#">Performance Strategy</a></li>
+                                    </ul>
+                                </div>    
+                                <div class="col-lg-3">
+                                    <button class="mega-title" type="button">INTEGRATED SERVICES</button>
+                                    <h6 class="mega-heading">INTEGRATED SERVICES</h6>    
+                                
+                                    <div class="row">
+                                        <div class="col-7">
+                                            <ul class="mega-list">
+                                                <li><a href="#">Website Development</a></li>
+                                                <li><a href="#">Marketplace</a></li>
+                                                <li><a href="#">Digital Marketing</a></li>
+                                                <li><a href="#">Payment Gateway</a></li>
+                                            </ul>
+                                        </div>
+                                
+                                        <div class="col-5">
+                                            <ul class="mega-list">
+                                                <li><a href="#">CRM Solutions</a></li>
+                                                <li><a href="#">Cloud Support</a></li>
+                                                <li><a href="#">Mobile App</a></li>
+                                                <li><a href="#">IT Consulting</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>    
+                     <li class="nav-item"><a class="nav-link" href="#">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Knowledge Centre</a></li>
                     <li class="nav-item"><a class="nav-link" href="#">Marketplace</a></li>
                     <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
                     <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
-                </ul>
-                <div class="d-flex gap-2">
+                </ul>    
+                <div class="d-flex gap-2 mt-3 mt-lg-0 flex-column flex-lg-row">
                     <button class="btn btn-light">Login</button>
                     <button class="btn btn-primary">Start Free</button>
                 </div>
@@ -54,88 +117,220 @@
         </div>
     </section>
    
-    <section class="section-padding bg-white py-5">
+    <section class="section-padding bg-light py-5 ">
         <div class="container">
     
-            <div class="text-center mb-5">
-                <span class="section-subtitle">Why It Matters</span>
-                <h2 class="section-title">Why Investment Pitch Support Matters</h2>
+            <div class="text-center">
+                <span class="section-subtitle">Investment Pitch Support</span>
+                <h2 class="section-title">We don’t just build your pitch—we mentor you to build a fundable business story.</h2>
                 <p class="section-desc">
-                    A great idea is not enough. You need a powerful story, strong numbers, and a clear vision 
-                    to convince investors. We help you present your business in the most impactful way.
+                    At Bizzcrate, we believe a great pitch doesn’t come from slides—it comes from clarity of thought, strength of business fundamentals, and the confidence of the founder presenting it.
+                </p>
+                <p class="section-desc">
+                    That’s why we go beyond creating investor decks. We work alongside you as mentors—helping you think like investors, structure your narrative, and present your business in a way that inspires trust and attracts the right capital.
                 </p>
             </div>
-    
-            <div class="row justify-content-center">
-    
-                <div class="col-md-4 col-sm-6 mb-4">
-                    <div class="feature-box1 text-center p-4 h-100">
-                        <div class="icon-box"><i class="bi bi-file-earmark-slides"></i></div>
-                        <h4>Professional Deck Design</h4>
-                        <p>Create visually appealing and structured investor presentations.</p>
-                    </div>
-                </div>
-    
-                <div class="col-md-4 col-sm-6 mb-4">
-                    <div class="feature-box1 text-center p-4 h-100">
-                        <div class="icon-box"><i class="bi bi-graph-up"></i></div>
-                        <h4>Data-Driven Storytelling</h4>
-                        <p>Present insights, projections, and growth metrics effectively.</p>
-                    </div>
-                </div>
-    
-                <div class="col-md-4 col-sm-6 mb-4">
-                    <div class="feature-box1 text-center p-4 h-100">
-                        <div class="icon-box"><i class="bi bi-cash-coin"></i></div>
-                        <h4>Investor Readiness</h4>
-                        <p>Prepare your business to confidently approach investors and funding partners.</p>
-                    </div>
-                </div>
-    
-            </div>
-    
         </div>
     </section>
     
+    <section class="checklist-section pt-5">
+        <div class="container">
     
-    <!-- WHAT WE COVER -->
-    <section class="section-padding bg-light pt-0 py-5">
-        <div class="container text-center">
+            <!-- Heading -->
+            <div class="section-heading">
+                <h1>Investment Pitch Support</h1>
+                <p>
+                    We help founders build investor-ready pitches with clarity, confidence, and conviction.
+                    From idea structuring to final investor conversations, Bizzcrate prepares you to win the room.
+                </p>
+            </div>
     
-            <span class="section-subtitle">Pitch Scope</span>
-            <h2 class="section-title mb-2">What We Help You Build</h2>
-    
-            <div class="row mt-4">
+            <div class="row g-4">
     
                 <!-- 1 -->
-                <div class="col-md-3 col-6 mb-4">
-                    <div class="user-card">
-                        <i class="bi bi-lightbulb"></i>
-                        <h5>Business Story</h5>
+                <div class="col-lg-6">
+                    <div class="checklist-card">
+                        <div class="div-top">
+                            <h3>1. Pitch Thinking & Story Mentorship</h3>
+                            <a href="" class="apply-btn">Apply</a>
+                        </div>
+                        <ul>
+                            <li>Think like investors</li>
+                            <li>Structured business storytelling</li>
+                            <li>Clear problem–solution narrative</li>
+                            <li>Build strong conviction</li>
+                        </ul>
                     </div>
                 </div>
     
                 <!-- 2 -->
-                <div class="col-md-3 col-6 mb-4">
-                    <div class="user-card">
-                        <i class="bi bi-bar-chart"></i>
-                        <h5>Financial Projections</h5>
+                <div class="col-lg-6">
+                    <div class="checklist-card">
+                        <div class="div-top">
+                            <h3>2. Pitch Deck Creation</h3>
+                            <a href="" class="apply-btn">Apply</a>
+                        </div>
+                        <ul>
+                            <li>Co-create investor pitch deck</li>
+                            <li>Understand each slide purpose</li>
+                            <li>Clarity-driven content</li>
+                            <li>Professional presentation design</li>
+                        </ul>
                     </div>
                 </div>
     
                 <!-- 3 -->
-                <div class="col-md-3 col-6 mb-4">
-                    <div class="user-card">
-                        <i class="bi bi-people"></i>
-                        <h5>Market Analysis</h5>
+                <div class="col-lg-6">
+                    <div class="checklist-card">
+                        <div class="div-top">
+                            <h3>3. Pitch Deck Review</h3>
+                            <a href="" class="apply-btn">Apply</a>
+                        </div>
+                        <ul>
+                            <li>Deep evaluation of decks</li>
+                            <li>Identify gaps & weaknesses</li>
+                            <li>Improve messaging & flow</li>
+                            <li>Align with investor expectations</li>
+                        </ul>
                     </div>
                 </div>
     
                 <!-- 4 -->
-                <div class="col-md-3 col-6 mb-4">
-                    <div class="user-card">
-                        <i class="bi bi-bullseye"></i>
-                        <h5>Growth Strategy</h5>
+                <div class="col-lg-6">
+                    <div class="checklist-card">
+                        <div class="div-top">
+                            <h3>4. Financial Clarity</h3>
+                            <a href="" class="apply-btn">Apply</a>
+                        </div>
+                        <ul>
+                            <li>Financial storytelling guidance</li>
+                            <li>Realistic projections</li>
+                            <li>Unit economics clarity</li>
+                            <li>Confident number presentation</li>
+                        </ul>
+                    </div>
+                </div>
+    
+                <!-- 5 -->
+                <div class="col-lg-6">
+                    <div class="checklist-card">
+                        <div class="div-top">
+                            <h3>5. Valuation & Fundraising Strategy</h3>
+                            <a href="" class="apply-btn">Apply</a>
+                        </div>
+                        <ul>
+                            <li>Understand startup valuation</li>
+                            <li>Equity & dilution guidance</li>
+                            <li>Fundraising timing strategy</li>
+                            <li>Align growth & funding vision</li>
+                        </ul>
+                    </div>
+                </div>
+    
+                <!-- 6 -->
+                <div class="col-lg-6">
+                    <div class="checklist-card">
+                        <div class="div-top">
+                            <h3>6. Founder Pitch Coaching</h3>
+                            <a href="" class="apply-btn">Apply</a>
+                        </div>
+                        <ul>
+                            <li>Presentation training</li>
+                            <li>Confidence & clarity building</li>
+                            <li>Handle investor questions</li>
+                            <li>Practice real scenarios</li>
+                        </ul>
+                    </div>
+                </div>
+    
+                <!-- 7 -->
+                <div class="col-lg-6">
+                    <div class="checklist-card">
+                        <div class="div-top">
+                            <h3>7. Investor Mindset Alignment</h3>
+                            <a href="" class="apply-btn">Apply</a>
+                        </div>
+                        <ul>
+                            <li>Understand investor expectations</li>
+                            <li>Position business correctly</li>
+                            <li>Avoid common mistakes</li>
+                            <li>Build trust & credibility</li>
+                        </ul>
+                    </div>
+                </div>
+    
+                <!-- 8 -->
+                <div class="col-lg-6">
+                    <div class="checklist-card">
+                        <div class="div-top">
+                            <h3>8. Data Room Preparation</h3>
+                            <a href="" class="apply-btn">Apply</a>
+                        </div>
+                        <ul>
+                            <li>Organize required documents</li>
+                            <li>Prepare for due diligence</li>
+                            <li>Structure financial & legal data</li>
+                            <li>Ensure transparency</li>
+                        </ul>
+                    </div>
+                </div>
+    
+                <!-- 9 -->
+                <div class="col-lg-6">
+                    <div class="checklist-card">
+                        <div class="div-top">
+                            <h3>9. Investor Outreach Guidance</h3>
+                            <a href="" class="apply-btn">Apply</a>
+                        </div>
+                        <ul>
+                            <li>Approach investors effectively</li>
+                            <li>Craft outreach messages</li>
+                            <li>Position for introductions</li>
+                            <li>Handle early conversations</li>
+                        </ul>
+                    </div>
+                </div>
+    
+                <!-- 10 -->
+                <div class="col-lg-6">
+                    <div class="checklist-card">
+                        <div class="div-top">
+                            <h3>10. Demo Day Preparation</h3>
+                            <a href="" class="apply-btn">Apply</a>
+                        </div>
+                        <ul>
+                            <li>Short impactful pitch creation</li>
+                            <li>Live presentation practice</li>
+                            <li>Feedback-based improvements</li>
+                            <li>Confidence for stage pitching</li>
+                        </ul>
+                    </div>
+                </div>
+    
+            </div>
+    
+            <!-- Bottom Section -->
+            <div class="row g-4 mt-4">
+    
+                <div class="col-lg-6">
+                    <div class="checklist-card">
+                        <h3>Our Approach</h3>
+                        <p>
+                            We don’t pitch for you—we prepare you to win the room. Our focus is to help you present
+                            your business with clarity, confidence, and conviction in front of investors.
+                        </p>
+                    </div>
+                </div>
+    
+                <div class="col-lg-6">
+                    <div class="checklist-card">
+                        <h3>Outcome You Can Expect</h3>
+                        <ul>
+                            <li>Investor-ready pitch with strong clarity</li>
+                            <li>Clear articulation of business vision</li>
+                            <li>Confidence in investor discussions</li>
+                            <li>Higher chances of attracting right capital</li>
+                        </ul>
                     </div>
                 </div>
     
@@ -143,73 +338,7 @@
     
         </div>
     </section>
-    
-    
-    <!-- HOW IT WORKS -->
-    <section class="section-padding bg-white py-5">
-        <div class="container text-center">
-    
-            <h2 class="section-title">How It Works</h2>
-    
-            <div class="row mt-4">
-    
-                <div class="col-md-3 col-6 mb-4">
-                    <div class="step-box">1<br>Share Idea</div>
-                </div>
-    
-                <div class="col-md-3 col-6 mb-4">
-                    <div class="step-box">2<br>Draft Pitch</div>
-                </div>
-    
-                <div class="col-md-3 col-6 mb-4">
-                    <div class="step-box">3<br>Expert Review</div>
-                </div>
-    
-                <div class="col-md-3 col-6 mb-4">
-                    <div class="step-box">4<br>Final Presentation</div>
-                </div>
-    
-            </div>
-    
-        </div>
-    </section>
-    
-    
-    <!-- BENEFITS -->
-    <section class="section-padding bg-light py-5">
-        <div class="container text-center">
-    
-            <h2 class="section-title">Key Benefits</h2>
-    
-            <div class="row mt-4">
-    
-                <div class="col-md-4 col-sm-6 mb-4">
-                    <div class="why-card-box">
-                        <i class="bi bi-lightning"></i>
-                        <p>Stronger First Impression</p>
-                    </div>
-                </div>
-    
-                <div class="col-md-4 col-sm-6 mb-4">
-                    <div class="why-card-box">
-                        <i class="bi bi-shield-check"></i>
-                        <p>Build Investor Trust</p>
-                    </div>
-                </div>
-    
-                <div class="col-md-4 col-sm-6 mb-4">
-                    <div class="why-card-box">
-                        <i class="bi bi-graph-up"></i>
-                        <p>Increase Funding Chances</p>
-                    </div>
-                </div>
-    
-            </div>
-    
-        </div>
-    </section>
-    
-    
+
     <!-- CTA -->
     <section class="cta-section text-center">
         <div class="container">
@@ -443,7 +572,8 @@
 
     <script src="js/bootstrap.bundle.min.js"></script>
     <script src="js/swiper-bundle.min.js"></script>
-    <script src="js/aos.js"></script>
+     <script src="js/aos.js"></script>
+    <script src="js/main.js"></script>
     <script>
         AOS.init();
     </script>

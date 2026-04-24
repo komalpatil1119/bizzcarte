@@ -18,24 +18,87 @@
 <body>
 
     <!-- HEADER -->
-    <nav class="navbar navbar-expand-lg bg-white sticky-top">
-        <div class="container">
+    <nav class="navbar navbar-expand-lg bg-white sticky-top shadow-sm">
+        <div class="container">    
             <a class="navbar-brand logo-img" href="index.html">
-                <img src="img/logo.jpg" class="img-fluid">
-            </a>
-            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+                <img src="img/logo.jpg" class="img-fluid" alt="Logo">
+            </a>    
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
                 <span class="navbar-toggler-icon"></span>
-            </button>
+            </button>    
             <div class="collapse navbar-collapse" id="nav">
-                <ul class="navbar-nav mx-auto">
-                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="products-and-services.html">Products & Services</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#">Pricing</a></li>
+                <ul class="navbar-nav mx-auto">    
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item mega-dropdown">
+                        <a class="nav-link mega-toggle" href="#">Products & Services<i class="bi bi-chevron-down ms-1"></i></a>    
+                        <div class="mega-menu shadow">
+                            <div class="row g-4">    
+                                <div class="col-lg-3">
+                                    <button class="mega-title" type="button">FOR STARTUPS</button>
+                                    <h6 class="mega-heading">FOR STARTUPS</h6>    
+                                    <ul class="mega-list">
+                                        <li><a href="idea-validation.html">Idea Validation</a></li>
+                                        <li><a href="business-incorporation.html">Business Incorporation</a></li>
+                                        <li><a href="business-mentorship.html">Business Mentorship</a></li>
+                                        <li><a href="investment-pitch-support.html">Investment Pitch Support</a></li>
+                                    </ul>
+                                </div>    
+                                <div class="col-lg-3">
+                                    <button class="mega-title" type="button">FOR GROWING BUSINESSES</button>
+                                    <h6 class="mega-heading">FOR GROWING BUSINESSES</h6>    
+                                    <ul class="mega-list">
+                                        <li><a href="#">Business Advisory</a></li>
+                                        <li><a href="#">Marketplace Platform</a></li>
+                                        <li><a href="#">Sales & Marketing</a></li>
+                                        <li><a href="#">Process Automation</a></li>
+                                    </ul>
+                                </div>    
+                                <div class="col-lg-3">
+                                    <button class="mega-title" type="button">FOR MATURE ORGANIZATIONS</button>
+                                    <h6 class="mega-heading">FOR MATURE ORGANIZATIONS</h6>    
+                                    <ul class="mega-list">
+                                        <li><a href="#">ERP Consulting</a></li>
+                                        <li><a href="#">Business Scaling</a></li>
+                                        <li><a href="#">Risk Management</a></li>
+                                        <li><a href="#">Performance Strategy</a></li>
+                                    </ul>
+                                </div>    
+                                <div class="col-lg-3">
+                                    <button class="mega-title" type="button">INTEGRATED SERVICES</button>
+                                    <h6 class="mega-heading">INTEGRATED SERVICES</h6>    
+                                
+                                    <div class="row">
+                                        <div class="col-7">
+                                            <ul class="mega-list">
+                                                <li><a href="#">Website Development</a></li>
+                                                <li><a href="#">Marketplace</a></li>
+                                                <li><a href="#">Digital Marketing</a></li>
+                                                <li><a href="#">Payment Gateway</a></li>
+                                            </ul>
+                                        </div>
+                                
+                                        <div class="col-5">
+                                            <ul class="mega-list">
+                                                <li><a href="#">CRM Solutions</a></li>
+                                                <li><a href="#">Cloud Support</a></li>
+                                                <li><a href="#">Mobile App</a></li>
+                                                <li><a href="#">IT Consulting</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>    
+                     <li class="nav-item"><a class="nav-link" href="#">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Knowledge Centre</a></li>
                     <li class="nav-item"><a class="nav-link" href="#">Marketplace</a></li>
                     <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
                     <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
-                </ul>
-                <div class="d-flex gap-2">
+                </ul>    
+                <div class="d-flex gap-2 mt-3 mt-lg-0 flex-column flex-lg-row">
                     <button class="btn btn-light">Login</button>
                     <button class="btn btn-primary">Start Free</button>
                 </div>
@@ -448,7 +511,8 @@
 
     <script src="js/bootstrap.bundle.min.js"></script>
     <script src="js/swiper-bundle.min.js"></script>
-    <script src="js/aos.js"></script>
+     <script src="js/aos.js"></script>
+    <script src="js/main.js"></script>
     <script>
         AOS.init();
     </script>
