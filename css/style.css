@@ -1,6 +1,7 @@
 
 body {
-    font-family: 'Poppins', sans-serif
+    font-family: 'Poppins', sans-serif;
+    
 }
 
 .navbar {
@@ -819,9 +820,9 @@ textarea.form-control {
   padding: 60px;
 }
 .service-card h4 {
-  font-size: 20px;
+  font-size: 18px;
     line-height: 1.5;
-    font-weight: 400;
+    font-weight: 600;
     color: #3a3a3a;
     margin-bottom: 0px;
   font-family: 'Poppins', sans-serif;
@@ -987,7 +988,7 @@ textarea.form-control {
 }
 
 .cta-desc {
-  max-width: 600px;
+  max-width: 800px;
   margin: auto;
   font-size: 16px;
   opacity: 0.9;
@@ -1018,6 +1019,11 @@ textarea.form-control {
 .btn-outline-light:hover {
   background: #fff;
   color: #0077c8;
+}
+.faq-section .user-card{
+  font-size: 13px;
+  padding: 23px 13px;
+  font-weight: 600;
 }
 .user-card {
   background: #fff;
@@ -1137,7 +1143,7 @@ textarea.form-control {
 .section-heading p{
   font-size:16px;
   color:#64748b;
-  max-width:850px;
+  max-width:950px;
   margin:0 auto;
   line-height:1.7;
 }
@@ -1293,7 +1299,7 @@ textarea.form-control {
 .mega-list li a {
   text-decoration: none;
   color: #333;
-  font-size: 15px;
+  font-size: 13px;
 }
 
 .mega-list li a:hover {
@@ -1626,4 +1632,7 @@ textarea.form-control {
     .client-box img{
         max-height: 50px;
     }
+    .reinvent-section {
+      padding: 60px 0px;
+  }
 }
