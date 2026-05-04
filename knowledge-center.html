@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Knowledge Centre - BIZZCRATE</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="css/aos.css" rel="stylesheet">
+    <link href="css/fontcss2.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/swiper-bundle.min.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <nav class="navbar navbar-expand-lg bg-white sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand logo-img" href="index.html">
+                <img src="img/logo.jpg" class="img-fluid" alt="Logo">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="nav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item mega-dropdown">
+                        <a class="nav-link mega-toggle" href="#">Products & Services<i
+                                class="bi bi-chevron-down ms-1"></i></a>
+                        <div class="mega-menu shadow">
+                            <div class="row g-4">
+                                <div class="col-lg-2">
+                                    <button class="mega-title" type="button">FOR STARTUPS</button>
+                                    <h6 class="mega-heading">FOR STARTUPS</h6>
+                                    <ul class="mega-list">
+                                        <li><a href="idea-validation.html">Idea Validation</a></li>
+                                        <li><a href="business-incorporation.html">Business Incorporation</a></li>
+                                        <li><a href="business-mentorship.html">Business Mentorship</a></li>
+                                        <li><a href="investment-pitch-support.html">Investment Pitch Support</a></li>
+                                    </ul>
+                                </div>
+                                <div class="col-lg-3">
+                                    <button class="mega-title" type="button">FOR GROWING BUSINESSES</button>
+                                    <h6 class="mega-heading">FOR GROWING BUSINESSES</h6>
+                                    <ul class="mega-list">
+                                        <li><a href="statutory-and-compliance-advisory.html">Statutory & Compliance Advisory</a></li>
+                                        <li><a href="growth-strategy-and-mentorship.html">Growth Strategy & Mentorship</a></li>
+                                        <li><a href="investment-pitching-support.html">Investment Pitching Support</a></li>
+                                        <li><a href="expansion-and-international-footprint.html">Expansion & International Footprint</a></li>
+                                    </ul>
+                                </div>
+                                <div class="col-lg-3">
+                                    <button class="mega-title" type="button">FOR MATURE ORGANIZATIONS</button>
+                                    <h6 class="mega-heading">FOR MATURE ORGANIZATIONS</h6>
+                                    <ul class="mega-list">
+                                        <li><a href="business-evaluation-and-diagnostics.html">Business Evaluation & Diagnostics</a></li>
+                                        <li><a href="operational-structural-renovation.html">Operational & Structural Renovation</a></li>
+                                        <li><a href="digital-transformation-support.html">Digital Transformation Support</a></li>
+                                        <li><a href="turnaround-strategy-repositioning.html">Turnaround Strategy & Repositioning</a></li>
+                                    </ul>
+                                </div>
+                                <div class="col-lg-4">
+                                    <button class="mega-title" type="button">INTEGRATED SERVICES</button>
+                                    <h6 class="mega-heading">INTEGRATED SERVICES</h6>
+
+                                    <div class="row">
+                                        <div class="col-7">
+                                            <ul class="mega-list">
+                                                <li><a href="#">Website Development</a></li>
+                                                <li><a href="#">Marketplace</a></li>
+                                                <li><a href="#">Digital Marketing</a></li>
+                                                <li><a href="#">Payment Gateway</a></li>
+                                            </ul>
+                                        </div>
+
+                                        <div class="col-5">
+                                            <ul class="mega-list">
+                                                <li><a href="#">CRM Solutions</a></li>
+                                                <li><a href="#">Cloud Support</a></li>
+                                                <li><a href="#">Mobile App</a></li>
+                                                <li><a href="#">IT Consulting</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="#">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link" href="knowledge-center.html">Knowledge Centre</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Marketplace</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                </ul>
+                <div class="d-flex gap-2 mt-3 mt-lg-0 flex-column flex-lg-row">
+                    <button class="btn btn-light">Login</button>
+                    <button class="btn btn-primary">Start Free</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <section class="breadcrumb-section">
+        <div class="container">
+            <div class="breadcrumb-content text-center">
+                <h1>Knowledge Centre</h1>
+                <ul class="breadcrumb-list">
+                    <li><a href="#">Home</a></li>
+                    <li class="active">Knowledge Centre</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <div class="search-box">
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <input type="text" class="form-control" placeholder="Search courses, articles, guides...">
+                    </div>
+                    <div class="col-md-3">
+                        <select class="form-select">
+                            <option>All Categories</option>
+                            <option>Free Courses</option>
+                            <option>Premium Courses</option>
+                            <option>Web Design</option>
+                            <option>Business</option>
+                        </select>
+                    </div>
+                    <div class="col-md-3">
+                        <button class="btn btn-primary w-100"><i class="bi bi-search"></i> Search</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-4">
+                <h2 class="section-title">Featured Learning Courses</h2>
+                <p class="section-subtitle">Start learning with professional free and premium knowledge resources.</p>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="course-card">
+                        <div class="course-img"
+                            style="background-image:url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80');">
+                            <span class="badge-free">FREE COURSE</span>
+                        </div>
+                        <div class="course-body">
+                            <div class="course-category">Web Design</div>
+                            <h4>HTML & CSS Basics for Beginners</h4>
+                            <p>Learn the foundation of website design with practical examples, layout concepts, and
+                                responsive design basics.</p>
+
+                            <div class="course-meta">
+                                <span><i class="bi bi-clock"></i> 2 Hours</span>
+                                <span><i class="bi bi-play-circle"></i> 12 Lessons</span>
+                                <span><i class="bi bi-star"></i> 4.8</span>
+                            </div>
+
+                            <div class="price-row">
+                                <div class="price free">Free</div>
+                                <a href="#" class="course-btn free-btn">Start Learning</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="course-card">
+                        <div class="course-img"
+                            style="background-image:url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80');">
+                            <span class="badge-premium">PREMIUM</span>
+                        </div>
+                        <div class="course-body">
+                            <div class="course-category">Business Growth</div>
+                            <h4>Business Strategy & Digital Growth</h4>
+                            <p>Understand digital transformation, customer journey, online growth systems, and business
+                                positioning.</p>
+
+                            <div class="course-meta">
+                                <span><i class="bi bi-clock"></i> 5 Hours</span>
+                                <span><i class="bi bi-play-circle"></i> 28 Lessons</span>
+                                <span><i class="bi bi-star"></i> 4.9</span>
+                            </div>
+
+                            <div class="price-row">
+                                <div class="price">₹999</div>
+                                <a href="#" class="course-btn"><i class="bi bi-cart-fill"></i> Buy Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="course-card">
+                        <div class="course-img"
+                            style="background-image:url('https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=80');">
+                            <span class="badge-free">FREE GUIDE</span>
+                        </div>
+                        <div class="course-body">
+                            <div class="course-category">Startup</div>
+                            <h4>Startup Knowledge Guide</h4>
+                            <p>Get practical knowledge about idea validation, business setup, planning, and startup
+                                readiness.</p>
+
+                            <div class="course-meta">
+                                <span><i class="bi bi-file-earmark-text"></i> Guide</span>
+                                <span><i class="bi bi-download"></i> PDF</span>
+                                <span><i class="bi bi-star"></i> 4.7</span>
+                            </div>
+
+                            <div class="price-row">
+                                <div class="price free">Free</div>
+                                <a href="#" class="course-btn free-btn">Download</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="pb-5">
+        <div class="container">
+            <div class="text-center mb-4">
+                <h2 class="section-title">Why Learn From Our Knowledge Center?</h2>
+                <p class="section-subtitle">Everything is designed to make learning simple, practical, and useful.</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-3 col-6">
+                    <div class="feature-box">
+                        <i class="bi bi-mortarboard"></i>
+                        <h5>Expert Content</h5>
+                        <p>Learn from well-structured professional resources.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-6">
+                    <div class="feature-box">
+                        <i class="bi bi-play-btn"></i>
+                        <h5>Video Lessons</h5>
+                        <p>Easy-to-follow course style learning format.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-6">
+                    <div class="feature-box">
+                        <i class="bi bi-file-earmark-arrow-down"></i>
+                        <h5>Free Downloads</h5>
+                        <p>Access free guides, PDFs, checklists and notes.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-6">
+                    <div class="feature-box">
+                        <i class="bi bi-patch-check"></i>
+                        <h5>Practical Skills</h5>
+                        <p>Improve knowledge with real-world learning topics.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="pb-5">
+        <div class="container">
+            <div class="cta-box">
+                <h2>Start Learning Today</h2>
+                <p>Explore free resources or unlock premium courses to grow your knowledge faster.</p>
+                <a href="#" class="btn">Explore All Courses <i class="bi bi-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+   
+
+    <!-- FOOTER -->
+    <footer class="footer-main">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-6 mb-2">
+                    <h5 class="footer-title">Product</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">ERP Solutions</a></li>
+                        <li><a href="#">AI Tools</a></li>
+                        <li><a href="#">Marketplace</a></li>
+                        <li><a href="#">Integrations</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-6 mb-2">
+                    <h5 class="footer-title">Company</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Leadership</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-6 mb-2">
+                    <h5 class="footer-title">Resources</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Case Studies</a></li>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="support.html">Support</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-6 mb-2">
+                    <h5 class="footer-title">Legal</h5>
+                    <ul class="footer-links">
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="terms-and-conditions.html">Terms & Conditions</a></li>
+                        <li><a href="compliance.html">Compliance</a></li>
+                        <li><a href="security.html">Security</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="footer-divider">
+            <div class="row align-items-center">
+                <!-- Contact Info -->
+                <div class="col-lg-4 text-lg-start  mb-3">
+                    <p class="footer-contact">
+                        <i class="bi bi-telephone-fill"></i> +91 9876543210
+                    </p>
+                    <p class="footer-contact">
+                        <i class="bi bi-envelope-fill"></i> info@bizzcrate.com
+                    </p>
+                    <p class="footer-address">
+                        <i class="bi bi-geo-alt-fill"></i> Kryxus Digital Solutions Pvt. Ltd. (ABUZZ Division) 2nd Floor, Sawant Villa, Opp. Sai Shraddha Hospital Rambaug lane No-2, Kalyan(W) Thane, 421301, Maharashtra, India.
+                    </p>
+                </div>
+                <div class="col-lg-4 text-center mb-3">
+                    <div class="footer-social">
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-linkedin"></i></a>
+                        <a href="#"><i class="bi bi-twitter"></i></a>
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-4 text-lg-end text-center mb-3">
+                    <div class="footer-badges">
+                        <img src="badge1.png" alt="Govt Approved">
+                        <img src="badge2.png" alt="Startup India">
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom text-center">
+                <p>© 2026 BIZZCRATE. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MOBILE STICKY BUTTON -->
+    <div class="d-lg-none sticky-bottom-btn">
+        <button class="btn btn-primary w-100">Start Free</button>
+    </div>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/swiper-bundle.min.js"></script>
+    <script src="js/aos.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        AOS.init();
+    </script>
+    <script>
+        const swiper = new Swiper(".testimonialSwiper", {
+            loop: true,
+            speed: 900,
+            spaceBetween: 30,
+            autoplay: {
+                delay: 2500,
+                disableOnInteraction: false,
+                pauseOnMouseEnter: true
+            },
+            slidesPerView: 1,
+            navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev"
+            },
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true
+            },
+            breakpoints: {
+                768: {
+                    slidesPerView: 2,
+                    spaceBetween: 25
+                },
+                1200: {
+                    slidesPerView: 3,
+                    spaceBetween: 30
+                }
+            },
+            on: {
+                init: function () {
+                    updateActiveCard(this);
+                },
+                slideChangeTransitionEnd: function () {
+                    updateActiveCard(this);
+                }
+            }
+        });
+
+        function updateActiveCard(swiperInstance) {
+            document.querySelectorAll(".testimonial-card").forEach(card => {
+                card.classList.remove("active-card");
+            });
+
+            const activeSlide = swiperInstance.slides[swiperInstance.activeIndex];
+            if (activeSlide) {
+                const activeCard = activeSlide.querySelector(".testimonial-card");
+                if (activeCard) {
+                    activeCard.classList.add("active-card");
+                }
+            }
+        }
+    </script>
+    <script>
+        var swiper1 = new Swiper(".clientSlider", {
+            loop: true,
+            speed: 2500,
+            spaceBetween: 20,
+            autoplay: {
+                delay: 0,
+                disableOnInteraction: false
+            },
+            freeMode: true,
+            grabCursor: true,
+            breakpoints: {
+                0: {
+                    slidesPerView: 2
+                },
+                576: {
+                    slidesPerView: 3
+                },
+                768: {
+                    slidesPerView: 4
+                },
+                992: {
+                    slidesPerView: 4
+                },
+                1200: {
+                    slidesPerView: 4
+                }
+            }
+        });
+    </script>
+</body>
+
+</html>

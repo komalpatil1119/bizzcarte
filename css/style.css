@@ -766,7 +766,7 @@ textarea.form-control {
 
 .extra-contact-box .item p,
 .extra-contact-box .item a {
-  font-size: 16px;
+  font-size: 14px;
   color: #555;
   margin-bottom: 0;
   text-decoration: none;
@@ -1634,5 +1634,286 @@ textarea.form-control {
     }
     .reinvent-section {
       padding: 60px 0px;
+  }
+}
+.knowledge-hero {
+  background: linear-gradient(120deg, #071b3a, #0b5ed7);
+  padding: 80px 0 120px;
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+}
+
+.knowledge-hero::after {
+  content: "";
+  position: absolute;
+  width: 420px;
+  height: 420px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.08);
+  right: -120px;
+  top: -140px;
+}
+
+.knowledge-hero h1 {
+  font-size: 48px;
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.knowledge-hero p {
+  max-width: 650px;
+  font-size: 18px;
+  color: #dbe7ff;
+}
+
+.search-box {
+  background: #fff;
+  padding: 18px;
+  border-radius: 18px;
+  box-shadow: 0 18px 45px rgba(0,0,0,0.12);
+  margin-top: -30px;
+  position: relative;
+  z-index: 2;
+}
+
+.search-box input,
+.search-box select {
+  height: 52px;
+  border-radius: 12px;
+  border: 1px solid #dde4ef;
+}
+
+.search-box .btn {
+  height: 52px;
+  border-radius: 12px;
+  font-weight: 700;
+  background: #0b5ed7;
+  border: none;
+}
+
+.section-title {
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.section-subtitle {
+  color: #6c7686;
+  margin-bottom: 30px;
+}
+
+.course-card {
+  background: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid #e5ecf5;
+  box-shadow: 0 12px 35px rgba(13, 37, 76, 0.08);
+  height: 100%;
+  transition: .3s ease;
+}
+
+.course-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 45px rgba(13, 37, 76, 0.16);
+}
+
+.course-img {
+  height: 190px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.badge-free {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  background: #12b76a;
+  color: #fff;
+  padding: 7px 14px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.badge-premium {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  background: #f59e0b;
+  color: #111;
+  padding: 7px 14px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.course-body {
+  padding: 24px;
+}
+
+.course-category {
+  color: #0b5ed7;
+  font-size: 13px;
+  font-weight: 800;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.course-body h4 {
+  font-size: 21px;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.course-body p {
+  color: #667085;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.course-meta {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  color: #596579;
+  font-size: 14px;
+  margin: 18px 0;
+}
+
+.course-meta i {
+  color: #0b5ed7;
+  margin-right: 5px;
+}
+
+.price-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid #edf1f7;
+  padding-top: 18px;
+}
+
+.price {
+  font-size: 22px;
+  font-weight: 900;
+  color: #071b3a;
+}
+
+.price.free {
+  color: #12b76a;
+}
+
+.course-btn {
+  background: #0b5ed7;
+  color: #fff;
+  padding: 10px 16px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.course-btn:hover {
+  background: #0847a6;
+  color: #fff;
+}
+
+.free-btn {
+  background: #12b76a;
+}
+
+.free-btn:hover {
+  background: #0f9f5d;
+}
+
+.feature-box {
+  background: #fff;
+  border-radius: 18px;
+  padding: 28px;
+  border: 1px solid #e5ecf5;
+  height: 100%;
+  text-align: center;
+}
+
+.feature-box i {
+  width: 62px;
+  height: 62px;
+  background: #eaf2ff;
+  color: #0b5ed7;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 18px;
+  font-size: 30px;
+  margin-bottom: 18px;
+}
+
+.feature-box h5 {
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.feature-box p {
+  color: #667085;
+  margin: 0;
+  font-size: 15px;
+}
+
+.cta-box {
+  background: linear-gradient(120deg, #071b3a, #0b5ed7);
+  border-radius: 26px;
+  padding: 45px;
+  color: #fff;
+  text-align: center;
+}
+
+.cta-box h2 {
+  font-weight: 900;
+  margin-bottom: 12px;
+}
+
+.cta-box p {
+  color: #dbe7ff;
+  margin-bottom: 24px;
+}
+
+.cta-box .btn {
+  background: #fff;
+  color: #0b5ed7;
+  border-radius: 12px;
+  padding: 12px 24px;
+  font-weight: 800;
+}
+
+@media(max-width: 768px) {
+  .knowledge-hero {
+    padding: 55px 0 100px;
+  }
+
+  .knowledge-hero h1 {
+    font-size: 34px;
+  }
+
+  .knowledge-hero p {
+    font-size: 16px;
+  }
+
+  .search-box {
+    margin-top: -55px;
+  }
+
+  .course-img {
+    height: 210px;
+  }
+
+  .price-row {
+    align-items: flex-start;
+    gap: 14px;
+    flex-direction: column;
+  }
+
+  .cta-box {
+    padding: 32px 20px;
   }
 }
